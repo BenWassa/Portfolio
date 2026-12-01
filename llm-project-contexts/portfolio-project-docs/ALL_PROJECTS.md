@@ -1,6 +1,6 @@
 # Portfolio Project Records (Compiled)
 
-Generated: 2026-10-25T17:00:43.860Z
+Generated: 2026-12-01T23:39:48.760Z
 Source folder: `llm-project-contexts/portfolio-project-docs/`
 Total project docs: 35
 
@@ -48,10 +48,10 @@ Source file: `agoge.md`
 
 # Agoge - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `agoge`
 
 ## Snapshot
@@ -98,10 +98,10 @@ Source file: `arc.md`
 
 # Arc - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `arc`
 
 ## Snapshot
@@ -146,10 +146,10 @@ Source file: `ares.md`
 
 # Ares - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `ares`
 
 ## Snapshot
@@ -196,10 +196,10 @@ Source file: `argus.md`
 
 # Argus - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `argus`
 
 ## Snapshot
@@ -214,7 +214,7 @@ Project slug: `argus`
 - Demo URL: https://benwassa.github.io/argus/
 - Demo mode: `playbook`
 - Repo URL: https://github.com/BenWassa/argus
-- Last verified: 2026-10-25
+- Last verified: 2026-12-01
 - Image path: `assets/projects/argus.png`
 - Image alt: Argus - Learning App
 
@@ -246,10 +246,10 @@ Source file: `chef-s-journal.md`
 
 # Chef's Journal - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `chef-s-journal`
 
 ## Snapshot
@@ -264,7 +264,7 @@ Project slug: `chef-s-journal`
 - Demo URL: https://benwassa.github.io/chefs-journal/
 - Demo mode: `playbook`
 - Repo URL: https://github.com/BenWassa/chefs-journal
-- Last verified: 2026-10-13
+- Last verified: 2026-12-01
 - Image path: `assets/projects/chefs-journal.png`
 - Image alt: Chef's Journal - Cooking Journal
 
@@ -296,10 +296,10 @@ Source file: `demeter.md`
 
 # Demeter - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `demeter`
 
 ## Snapshot
@@ -344,10 +344,10 @@ Source file: `drop.md`
 
 # drop - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `drop`
 
 ## Snapshot
@@ -394,10 +394,10 @@ Source file: `dukkha.md`
 
 # Dukkha - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `dukkha`
 
 ## Snapshot
@@ -443,10 +443,10 @@ Source file: `ecological-constellation.md`
 
 # Ecological Constellation - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `ecological-constellation`
 
 ## Snapshot
@@ -492,10 +492,10 @@ Source file: `faust.md`
 
 # Faust - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `faust`
 
 ## Snapshot
@@ -540,10 +540,10 @@ Source file: `flag.md`
 
 # Flag - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `flag`
 
 ## Snapshot
@@ -558,7 +558,7 @@ Project slug: `flag`
 - Demo URL: https://benwassa.github.io/flag/
 - Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/flag
-- Last verified: 2026-10-25
+- Last verified: 2026-12-01
 - Image path: `assets/projects/flag.png`
 - Image alt: Flag - Geography App
 
@@ -590,10 +590,10 @@ Source file: `great-decoupling.md`
 
 # Great Decoupling - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `great-decoupling`
 
 ## Snapshot
@@ -638,10 +638,10 @@ Source file: `haus.md`
 
 # HAUS - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `haus`
 
 ## Snapshot
@@ -688,10 +688,10 @@ Source file: `hearth.md`
 
 # Hearth - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `hearth`
 
 ## Snapshot
@@ -706,7 +706,7 @@ Project slug: `hearth`
 - Demo URL: https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo
 - Demo mode: `playbook`
 - Repo URL: https://github.com/BenWassa/hearth_v2
-- Last verified: 2026-10-02
+- Last verified: 2026-12-01
 - Image path: `assets/projects/hearth.png`
 - Image alt: Hearth - Watchlist
 
@@ -738,10 +738,10 @@ Source file: `hermes.md`
 
 # Hermes - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `hermes`
 
 ## Snapshot
@@ -788,10 +788,10 @@ Source file: `iris.md`
 
 # Iris - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `iris`
 
 ## Snapshot
@@ -838,10 +838,10 @@ Source file: `iroh.md`
 
 # Iroh - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `iroh`
 
 ## Snapshot
@@ -886,10 +886,10 @@ Source file: `layerup.md`
 
 # LayerUp - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `layerup`
 
 ## Snapshot
@@ -936,10 +936,10 @@ Source file: `macht.md`
 
 # Macht - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `macht`
 
 ## Snapshot
@@ -986,10 +986,10 @@ Source file: `morpheus.md`
 
 # Morpheus - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `morpheus`
 
 ## Snapshot
@@ -1036,10 +1036,10 @@ Source file: `narrative.md`
 
 # Narrative - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `narrative`
 
 ## Snapshot
@@ -1086,10 +1086,10 @@ Source file: `orpheus.md`
 
 # Orpheus - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `orpheus`
 
 ## Snapshot
@@ -1134,10 +1134,10 @@ Source file: `padme.md`
 
 # Padme - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `padme`
 
 ## Snapshot
@@ -1182,10 +1182,10 @@ Source file: `pantheon.md`
 
 # Pantheon - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `pantheon`
 
 ## Snapshot
@@ -1232,10 +1232,10 @@ Source file: `psi.md`
 
 # Psi - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `psi`
 
 ## Snapshot
@@ -1282,10 +1282,10 @@ Source file: `psyche.md`
 
 # Psyche - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `psyche`
 
 ## Snapshot
@@ -1330,10 +1330,10 @@ Source file: `punchbuggy.md`
 
 # Punchbuggy - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `punchbuggy`
 
 ## Snapshot
@@ -1380,10 +1380,10 @@ Source file: `pushup-challenge.md`
 
 # PushUp Challenge - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `pushup-challenge`
 
 ## Snapshot
@@ -1429,10 +1429,10 @@ Source file: `sankofa.md`
 
 # Sankofa - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `sankofa`
 
 ## Snapshot
@@ -1479,10 +1479,10 @@ Source file: `skywalker.md`
 
 # Skywalker - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `skywalker`
 
 ## Snapshot
@@ -1529,10 +1529,10 @@ Source file: `stark.md`
 
 # STARK - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `stark`
 
 ## Snapshot
@@ -1579,10 +1579,10 @@ Source file: `static.md`
 
 # Static - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `static`
 
 ## Snapshot
@@ -1627,10 +1627,10 @@ Source file: `vox-v2.md`
 
 # Vox v2 - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `vox-v2`
 
 ## Snapshot
@@ -1675,10 +1675,10 @@ Source file: `vox.md`
 
 # Vox - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `vox`
 
 ## Snapshot
@@ -1725,10 +1725,10 @@ Source file: `wrestle.md`
 
 # Wrestle - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `wrestle`
 
 ## Snapshot

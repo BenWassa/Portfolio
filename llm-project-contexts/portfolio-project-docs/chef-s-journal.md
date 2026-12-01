@@ -1,9 +1,9 @@
 # Chef's Journal - Portfolio Project Record
 
-Generated: 2026-10-24T13:37:33.549Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: release/portfolio-refresh-1
-Commit: 0813d5b
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `chef-s-journal`
 
 ## Snapshot
@@ -18,7 +18,7 @@ Project slug: `chef-s-journal`
 - Demo URL: https://benwassa.github.io/chefs-journal/
 - Demo mode: `playbook`
 - Repo URL: https://github.com/BenWassa/chefs-journal
-- Last verified: 2026-10-13
+- Last verified: 2026-12-01
 - Image path: `assets/projects/chefs-journal.png`
 - Image alt: Chef's Journal - Cooking Journal
 

@@ -191,7 +191,7 @@ export const projectsData: Project[] = [
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/hearth_v2',
     demoMode: 'playbook',
-    lastVerified: '2026-10-02',
+    lastVerified: '2026-12-01',
     techSpecs: {
       model: 'Firebase-Backed Watchlist App',
       stack: ['React', 'JavaScript', 'Firebase', 'Node.js', 'Express', 'Tailwind'],
@@ -299,7 +299,7 @@ export const projectsData: Project[] = [
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/argus',
     demoMode: 'playbook',
-    lastVerified: '2026-10-25',
+    lastVerified: '2026-12-01',
     techSpecs: {
       model: 'Local-First Learning App',
       stack: ['React', 'TypeScript', 'Vite', 'Firebase'],
@@ -343,7 +343,7 @@ export const projectsData: Project[] = [
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/flag',
     demoMode: 'live',
-    lastVerified: '2026-10-25',
+    lastVerified: '2026-12-01',
     techSpecs: {
       model: 'Offline-First PWA',
       stack: ['React', 'TypeScript', 'Three.js', 'Vite'],
@@ -365,7 +365,7 @@ export const projectsData: Project[] = [
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/chefs-journal',
     demoMode: 'playbook',
-    lastVerified: '2026-10-13',
+    lastVerified: '2026-12-01',
     techSpecs: {
       model: 'Firebase-Backed PWA',
       stack: ['React', 'Vite', 'Tailwind', 'Firebase'],

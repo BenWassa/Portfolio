@@ -1,9 +1,9 @@
 # Flag - Portfolio Project Record
 
-Generated: 2026-10-25T16:27:05.434Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-2
-Commit: 78f0b2c
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Project slug: `flag`
 
 ## Snapshot
@@ -18,7 +18,7 @@ Project slug: `flag`
 - Demo URL: https://benwassa.github.io/flag/
 - Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/flag
-- Last verified: 2026-10-25
+- Last verified: 2026-12-01
 - Image path: `assets/projects/flag.png`
 - Image alt: Flag - Geography App
 
