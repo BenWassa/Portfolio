@@ -3,14 +3,14 @@ status: open
 lane: standard
 issues: [35]
 owner: Ben
-updated: 2026-10-25
+updated: 2026-12-01
 ---
 
 # App icon corners and dimensions
 
 The square (app) cards show each app's icon. This page retains the initial audit and diagnoses,
 with the actual 21-card audit output captured from the combined approved PR #66 / #67 branch.
-PR #66 merged on 2026-10-25; PR #67 is the remaining approved correction batch.
+PR #66 merged on 2026-10-25. The Hermes row reflects the issue #68 follow-up.
 
 Measured with `node scripts/audit-icon-corners.mjs`, which reads the square cards out of
 `src/js/project-descriptions.ts` and the PNGs in `src/public/assets/projects/`. Re-run it after
@@ -29,7 +29,7 @@ Ecological 21.1%, PushUp 22.4%, Argus 22.7%). The approved target is encoded in 
 measured from each icon's own bounds. It is accurate for comparing icons with each other, not an
 exact figure for a squircle.
 
-## Result — PR #67 branch after incorporating merged PR #66 (21 square-labelled cards)
+## Result — PR #67 audit with the issue #68 Hermes update (21 square-labelled cards)
 
 | Card | File | Canvas | Radius | Icon body | Fill | Verdict |
 |---|---|---|---|---|---|---|
@@ -47,7 +47,7 @@ exact figure for a squircle.
 | Flag | `flag.png` | 1024×1024 | 20.0% | 1024×1024 | 100% | ok |
 | Chef's Journal | `chefs-journal.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Ecological Constellation | `ecological.png` | 1024×1024 | 21.1% | 1011×1014 | 99% | ok |
-| Hermes | `hermes.png` | 1024×1024 | 0.0% | 1024×1024 | 100% | remake: radius 0.0% |
+| Hermes | `hermes.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Ares | `ares.png` | 1024×1024 | 0.0% | 1024×1024 | 100% | remake: radius 0.0% |
 | Macht | `macht.png` | 1024×1024 | 19.7% | 1024×1024 | 100% | remake: radius 19.7% |
 | Pantheon | `pantheon.png` | 1024×1024 | 19.7% | 1024×1024 | 100% | remake: radius 19.7% |
@@ -57,15 +57,14 @@ exact figure for a squircle.
 
 ### Outstanding, outside approved icon batches
 
-The full auditor reads **21** cards whose source metadata says `orientation: 'square'`. **16 pass and 5 fail.** The five failures existed before this batch and are not touched in PR #67. All five canvas sizes are 1024×1024 and have 100% measured fill; the outstanding defect is corner treatment/classification.
+The full auditor reads **21** cards whose source metadata says `orientation: 'square'`. **17 pass and 4 fail.** The four remaining failures predate the Hermes update. All four canvas sizes are 1024×1024 and have 100% measured fill; the outstanding defect is corner treatment/classification.
 
-- **Hermes:** 0.0% measured radius. Source identity (masthead vs. app icon) needs review before applying a mask.
 - **Macht:** 19.7% radius; likely a preservation-only remask pending visual approval.
 - **Pantheon:** 19.7% radius; likely a preservation-only remask pending visual approval.
 - **Ares:** 0.0%; explicitly **landscape project artwork**, not a square app icon. Its `orientation: 'square'` data value needs separate card-layout review. Do not modify artwork for this audit.
 - **Iris:** 14.7%; also explicitly **landscape project artwork**, not a square app icon, despite `orientation: 'square'`. Do not modify artwork for this audit.
 
-The temporary experiment of making the full audit a mandatory PR check failed on these five previously unscoped entries; that workflow change was reverted. The 16 approved target assets passed the same CI audit output. Keep issue #35 open until the three remaining app identities are reviewed and landscape card metadata is reconciled. The rest of PR #67 retains existing artwork.
+The temporary experiment of making the full audit a mandatory PR check failed on these five previously unscoped entries; that workflow change was reverted. The 16 approved target assets passed the same CI audit output. Keep issue #35 open until the two remaining app icons are reviewed and landscape card metadata is reconciled. The rest of PR #67 retains existing artwork.
 
 ## Historical diagnoses from the original audit (before corrections)
 
@@ -136,7 +135,7 @@ on the site, because several repo icons are different artwork from the site's.
 | Macht | Partly | `macht/public/logo_fullpic.png` (1254) | Body is full-bleed but the corners are baked opaque near-white at about 20%. Masking at 22.5% removes them. `maskable-icon-512x512.png` is padded, not usable. |
 | Punchbuggy | Maybe (vector) | `punchbuggy/docs/icons/punchbuggy_old.svg` | Rect with `rx=120` on 512 (23.4%), removable. File name says `_old`; confirm it is the current artwork. The 1024 PNG in the repo is already rounded. |
 | PushUp Challenge | No | `template-pushup/public/icon.png` (1024) | Rounded art sitting on an opaque white square (254,254,254), not full-bleed. Would need the white keyed out. The real repo (`the-pushup-challenge-2025`) only has rounded 512 files. |
-| Hermes | Yes, but wrong app | `Hermes/archive/v1-hermes/public/hermes-icon-maskable-1024.png` | Caduceus on dark, square. It belongs to the archived v1 app. Current Hermes has only the flat "THE DAILY" masthead SVG. Ben's call which one represents the card. |
+| Hermes | Yes (vector) | `Hermes/docs/icons/icon-512.svg` | Official THE DAILY PWA icon rendered at 1024×1024 with a 22.5% circular corner mask. |
 | STARK | No | (none) | `STARK/public/icons/stark-ascent-1024.png` is full-bleed and square but it is a different design (orange ridge). The "S" icon on the site has no source file in the repo. |
 | Hearth | No | `hearth_v2/public/icons/icon-512.png` | Cream square, 512 only, with the art inset. Smaller than the site's file. |
 | HAUS | No | `HAUS/public/HAUS.png`, `archive/HAUS_v1.png` | Rounded only. `archive/HAUS_noBG_v1.svg` is a possible vector source for recomposing. |
@@ -161,7 +160,7 @@ Update this table as icons land. "Source" is where the final 1024 square is re-c
 | Macht | re-mask at 22.5% | `logo_fullpic.png` | not started |
 | Punchbuggy | correct padding, art retained | existing portfolio app icon | approved correction in PR #67 |
 | PushUp Challenge | correct padding, art retained | existing portfolio app icon | approved correction in PR #67 |
-| Hermes | choose icon, then cut | undecided | needs Ben |
+| Hermes | rasterize at 1024 with a 22.5% mask | [official PWA SVG](https://raw.githubusercontent.com/BenWassa/Hermes/main/docs/icons/icon-512.svg) | passes audit. [200px and 90px comparison](HERMES-ICON-BEFORE-AFTER.png) |
 | STARK, Vox, Wrestle, Narrative, HAUS | corner re-mask at 22.5%, art unchanged | the card's own PNG | merged via clean replacement PR #62 on 2026-10-25 (`scripts/standardize-app-icons.mjs`); obsolete PR #56 closed unmerged |
 | Hearth, Chef's Journal, Morpheus | correct padding, art retained | existing portfolio PNGs | approved corrections in PR #67; Hearth dark redesign excluded |
 | Ares, Iris | correct mistaken square classification; leave artwork alone | existing portfolio landscape art | excluded from icon changes; metadata/layout requires separate review |
@@ -202,4 +201,4 @@ leaves the PNGs themselves wrong. Not applied.
 
 ## Done when
 
-`node scripts/audit-icon-corners.mjs` must report `ok` for all in-scope app icons are compliant after integration into `main`. The current branch has **16/21** audit rows compliant: Hermes, Macht and Pantheon still need owner-reviewed corner treatment, while Ares/Iris need to be removed from the square-icon classification without changing their landscape artwork. PR-branch audit results alone do not close the task; verify CI and the deployed 390px/desktop page. Landscape art and deferred Hearth dark branding are outside this scope.
+`node scripts/audit-icon-corners.mjs` must report `ok` for all in-scope app icons are compliant after integration into `main`. The current branch has **17/21** audit rows compliant: Macht and Pantheon still need owner-reviewed corner treatment, while Ares/Iris need to be removed from the square-icon classification without changing their landscape artwork. PR-branch audit results alone do not close the task; verify CI and the deployed 390px/desktop page. Landscape art and deferred Hearth dark branding are outside this scope.
