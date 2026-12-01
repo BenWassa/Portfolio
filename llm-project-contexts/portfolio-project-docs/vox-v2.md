@@ -1,9 +1,9 @@
 # Vox v2 - Portfolio Project Record
 
-Generated: 2026-10-25T16:29:18.701Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-2
-Commit: 45040b0
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `vox-v2`
 
 ## Snapshot

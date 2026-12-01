@@ -49,7 +49,7 @@ const publicDir = path.resolve(rootDir, publicDirArg ?? 'src/public');
 
 // ---------------------------------------------------------------- constants
 const TYPES = ['narrative', 'app', 'psychology'];
-const STATUSES = ['active', 'draft', 'prototype'];
+const STATUSES = ['active', 'draft', 'prototype', 'completed'];
 const ORIENTATIONS = ['landscape', 'square'];
 const TIERS = ['featured', 'index'];
 const DEMO_MODES = ['playbook', 'live', 'template', 'none'];
@@ -60,6 +60,7 @@ const THEME_KEYS = ['primary', 'secondary', 'tertiary', 'bg'];
 const DEMO_ALLOW_PATTERNS = [
   /^https:\/\/benwassa\.github\.io\//,
   /^https:\/\/hearthv2--hearthv2\.us-east4\.hosted\.app\//,
+  /^https:\/\/pushup2025-df07b\.web\.app\//,
 ];
 const SECRET_PARAM = /^(token|access_token|key|api[-_]?key|secret|password|auth|sig|signature)$/i;
 

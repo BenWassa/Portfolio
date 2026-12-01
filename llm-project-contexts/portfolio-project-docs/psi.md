@@ -1,9 +1,9 @@
 # Psi - Portfolio Project Record
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `psi`
 
 ## Snapshot

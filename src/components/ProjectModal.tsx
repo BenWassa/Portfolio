@@ -18,6 +18,8 @@ const getStatusDotClass = (status: ProjectStatus) => {
       return 'bg-amber-500 shadow-[0_0_8px_rgba(245,158,11,0.4)]';
     case 'prototype':
       return 'bg-rose-500 shadow-[0_0_8px_rgba(244,63,94,0.4)]';
+    case 'completed':
+      return 'bg-zinc-500 shadow-[0_0_8px_rgba(113,113,122,0.4)]';
     default:
       return 'bg-gray-500';
   }
@@ -31,6 +33,8 @@ const getStatusTextClass = (status: ProjectStatus) => {
       return 'text-amber-400';
     case 'prototype':
       return 'text-rose-400';
+    case 'completed':
+      return 'text-zinc-400';
     default:
       return 'text-gray-400';
   }
@@ -260,7 +264,7 @@ const LandscapeModal: React.FC<{ project: FeaturedProject; onClose: () => void }
               <span
                 className={`text-[10px] font-bold tracking-wider uppercase ${getStatusTextClass(project.status)}`}
               >
-                {project.status}
+                {project.status === 'completed' ? 'Completed' : project.status}
               </span>
             </div>
           </div>
@@ -355,7 +359,7 @@ const SquareImageModal: React.FC<{ project: FeaturedProject; onClose: () => void
             <div className="flex items-center gap-1.5">
               <span className={`w-1.5 h-1.5 rounded-full ${getStatusDotClass(project.status)}`} />
               <span className={`text-[10px] font-bold tracking-wider uppercase ${getStatusTextClass(project.status)}`}>
-                {project.status}
+                {project.status === 'completed' ? 'Completed' : project.status}
               </span>
             </div>
           </div>
@@ -495,7 +499,7 @@ const SquareEmbedModal: React.FC<{ project: FeaturedProject; onClose: () => void
             <div className="flex items-center gap-1.5">
               <span className={`w-1.5 h-1.5 rounded-full ${getStatusDotClass(project.status)}`} />
               <span className={`text-[10px] font-bold tracking-wider uppercase ${getStatusTextClass(project.status)}`}>
-                {project.status}
+                {project.status === 'completed' ? 'Completed' : project.status}
               </span>
             </div>
           </div>

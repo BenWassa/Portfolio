@@ -1,9 +1,9 @@
 # Iroh - Portfolio Project Record
 
-Generated: 2026-10-25T16:27:05.434Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-2
-Commit: 78f0b2c
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `iroh`
 
 ## Snapshot

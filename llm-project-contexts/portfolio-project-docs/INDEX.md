@@ -1,10 +1,10 @@
 # Portfolio Project Docs Index
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
-Total projects: 35
+Branch: content/pushup-split-stark
+Commit: ba6669a
+Total projects: 36
 
 This folder is auto-generated on build. Edit source project data in `src/js/project-descriptions.ts`.
 
@@ -15,11 +15,12 @@ This folder is auto-generated on build. Edit source project data in `src/js/proj
 | Dukkha | `featured` | `draft` | `psychology` | `none` | 2026-10-02 | https://benwassa.github.io/dukkha/ | [dukkha.md](dukkha.md) |
 | Agoge | `featured` | `draft` | `narrative` | `none` | 2026-10-02 | https://benwassa.github.io/agoge/ | [agoge.md](agoge.md) |
 | drop | `featured` | `active` | `app` | `live` | 2026-10-02 | https://benwassa.github.io/drop/ | [drop.md](drop.md) |
-| STARK | `featured` | `prototype` | `app` | `live` | 2026-10-25 | https://benwassa.github.io/stark-v1/ | [stark.md](stark.md) |
+| STARK | `featured` | `prototype` | `app` | `none` | — | https://stark-35c53.web.app | [stark.md](stark.md) |
 | Vox | `featured` | `prototype` | `app` | `template` | — | https://benwassa.github.io/Vox_Showcase/ | [vox.md](vox.md) |
 | Punchbuggy | `featured` | `active` | `app` | `live` | 2026-10-02 | https://benwassa.github.io/punchbuggy/ | [punchbuggy.md](punchbuggy.md) |
 | Hearth | `featured` | `active` | `app` | `playbook` | 2026-12-01 | https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo | [hearth.md](hearth.md) |
-| PushUp Challenge | `featured` | `active` | `app` | `playbook` | 2026-10-25 | https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo | [pushup-challenge.md](pushup-challenge.md) |
+| PushUp Challenge | `featured` | `Completed` | `app` | `playbook` | 2026-10-25 | https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo | [pushup-challenge.md](pushup-challenge.md) |
+| PushUp 2027 | `featured` | `draft` | `app` | `playbook` | — | https://pushup2025-df07b.web.app/?mode=demo | [pushup-2027.md](pushup-2027.md) |
 | Wrestle | `featured` | `active` | `app` | `playbook` | 2026-10-02 | https://benwassa.github.io/wrestlePWA/ | [wrestle.md](wrestle.md) |
 | Narrative | `featured` | `active` | `app` | `template` | — | https://benwassa.github.io/Narrative/ | [narrative.md](narrative.md) |
 | Morpheus | `featured` | `active` | `app` | `template` | — | https://benwassa.github.io/template-morpheus/ | [morpheus.md](morpheus.md) |

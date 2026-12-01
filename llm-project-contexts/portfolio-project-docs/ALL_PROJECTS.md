@@ -1,8 +1,8 @@
 # Portfolio Project Records (Compiled)
 
-Generated: 2026-12-01T23:39:48.760Z
+Generated: 2026-12-01T23:52:33.249Z
 Source folder: `llm-project-contexts/portfolio-project-docs/`
-Total project docs: 35
+Total project docs: 36
 
 ## Included Files
 - [agoge.md](./agoge.md)
@@ -32,6 +32,7 @@ Total project docs: 35
 - [psi.md](./psi.md)
 - [psyche.md](./psyche.md)
 - [punchbuggy.md](./punchbuggy.md)
+- [pushup-2027.md](./pushup-2027.md)
 - [pushup-challenge.md](./pushup-challenge.md)
 - [sankofa.md](./sankofa.md)
 - [skywalker.md](./skywalker.md)
@@ -48,10 +49,10 @@ Source file: `agoge.md`
 
 # Agoge - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `agoge`
 
 ## Snapshot
@@ -98,10 +99,10 @@ Source file: `arc.md`
 
 # Arc - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `arc`
 
 ## Snapshot
@@ -146,10 +147,10 @@ Source file: `ares.md`
 
 # Ares - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `ares`
 
 ## Snapshot
@@ -196,10 +197,10 @@ Source file: `argus.md`
 
 # Argus - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `argus`
 
 ## Snapshot
@@ -246,10 +247,10 @@ Source file: `chef-s-journal.md`
 
 # Chef's Journal - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `chef-s-journal`
 
 ## Snapshot
@@ -296,10 +297,10 @@ Source file: `demeter.md`
 
 # Demeter - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `demeter`
 
 ## Snapshot
@@ -344,10 +345,10 @@ Source file: `drop.md`
 
 # drop - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `drop`
 
 ## Snapshot
@@ -394,10 +395,10 @@ Source file: `dukkha.md`
 
 # Dukkha - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `dukkha`
 
 ## Snapshot
@@ -443,10 +444,10 @@ Source file: `ecological-constellation.md`
 
 # Ecological Constellation - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `ecological-constellation`
 
 ## Snapshot
@@ -492,10 +493,10 @@ Source file: `faust.md`
 
 # Faust - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `faust`
 
 ## Snapshot
@@ -540,10 +541,10 @@ Source file: `flag.md`
 
 # Flag - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `flag`
 
 ## Snapshot
@@ -590,10 +591,10 @@ Source file: `great-decoupling.md`
 
 # Great Decoupling - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `great-decoupling`
 
 ## Snapshot
@@ -638,10 +639,10 @@ Source file: `haus.md`
 
 # HAUS - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `haus`
 
 ## Snapshot
@@ -688,10 +689,10 @@ Source file: `hearth.md`
 
 # Hearth - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `hearth`
 
 ## Snapshot
@@ -738,10 +739,10 @@ Source file: `hermes.md`
 
 # Hermes - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `hermes`
 
 ## Snapshot
@@ -788,10 +789,10 @@ Source file: `iris.md`
 
 # Iris - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `iris`
 
 ## Snapshot
@@ -838,10 +839,10 @@ Source file: `iroh.md`
 
 # Iroh - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `iroh`
 
 ## Snapshot
@@ -886,10 +887,10 @@ Source file: `layerup.md`
 
 # LayerUp - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `layerup`
 
 ## Snapshot
@@ -936,10 +937,10 @@ Source file: `macht.md`
 
 # Macht - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `macht`
 
 ## Snapshot
@@ -986,10 +987,10 @@ Source file: `morpheus.md`
 
 # Morpheus - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `morpheus`
 
 ## Snapshot
@@ -1036,10 +1037,10 @@ Source file: `narrative.md`
 
 # Narrative - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `narrative`
 
 ## Snapshot
@@ -1086,10 +1087,10 @@ Source file: `orpheus.md`
 
 # Orpheus - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `orpheus`
 
 ## Snapshot
@@ -1134,10 +1135,10 @@ Source file: `padme.md`
 
 # Padme - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `padme`
 
 ## Snapshot
@@ -1182,10 +1183,10 @@ Source file: `pantheon.md`
 
 # Pantheon - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `pantheon`
 
 ## Snapshot
@@ -1232,10 +1233,10 @@ Source file: `psi.md`
 
 # Psi - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `psi`
 
 ## Snapshot
@@ -1282,10 +1283,10 @@ Source file: `psyche.md`
 
 # Psyche - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `psyche`
 
 ## Snapshot
@@ -1330,10 +1331,10 @@ Source file: `punchbuggy.md`
 
 # Punchbuggy - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `punchbuggy`
 
 ## Snapshot
@@ -1375,22 +1376,72 @@ Project slug: `punchbuggy`
 
 ---
 
+## PushUp 2027 - Portfolio Project Record
+Source file: `pushup-2027.md`
+
+# PushUp 2027 - Portfolio Project Record
+
+Generated: 2026-12-01T23:52:32.989Z
+Source: `src/js/project-descriptions.ts`
+Branch: content/pushup-split-stark
+Commit: ba6669a
+Project slug: `pushup-2027`
+
+## Snapshot
+- Title: PushUp 2027
+- Tier: `featured`
+- Tag: Fitness Challenge App
+- Status: `draft`
+- Type: `app`
+- Orientation: `square`
+- Year: (not set)
+- Live URL: https://pushup2025-df07b.web.app/?mode=demo
+- Demo URL: https://pushup2025-df07b.web.app/?mode=demo
+- Demo mode: `playbook`
+- Repo URL: https://github.com/BenWassa/the-pushup-challenge-2025
+- Last verified: (not verified)
+- Image path: `assets/projects/pushup-2027.png`
+- Image alt: PushUp 2027 - Fitness App
+
+## Core Description
+- Card description: A personal push-up tracker for the annual challenge: quick logging, history and past-year records.
+- Portfolio summary: A personal tracker for the annual Push-Up Challenge, with large quick-log buttons, a rolling 30-day history and read-only records of past years.
+- Full description: PushUp 2027 is a mobile-first tracker for training and the annual Push-Up Challenge. It records sets, shows a rolling 30-day history and keeps past years available as read-only records. The demo uses fictional progress and resets on reload.
+
+## Technical Profile
+- Model: Personal Tracker
+- Stack: `React`, `Firebase`
+- Key features:
+- Quick Logging
+- 30-Day History
+- Past-Year Records
+
+## Theme
+- Primary: `#ef4444`
+- Secondary: `#b91c1c`
+- Tertiary: `#7f1d1d`
+- Background: `#4c0519`
+
+
+
+---
+
 ## PushUp Challenge - Portfolio Project Record
 Source file: `pushup-challenge.md`
 
 # PushUp Challenge - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `pushup-challenge`
 
 ## Snapshot
 - Title: PushUp Challenge
 - Tier: `featured`
 - Tag: Fitness Challenge App
-- Status: `active`
+- Status: `Completed`
 - Type: `app`
 - Orientation: `square`
 - Year: (not set)
@@ -1429,10 +1480,10 @@ Source file: `sankofa.md`
 
 # Sankofa - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `sankofa`
 
 ## Snapshot
@@ -1479,10 +1530,10 @@ Source file: `skywalker.md`
 
 # Skywalker - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `skywalker`
 
 ## Snapshot
@@ -1529,40 +1580,40 @@ Source file: `stark.md`
 
 # STARK - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `stark`
 
 ## Snapshot
 - Title: STARK
 - Tier: `featured`
-- Tag: Fitness Intelligence · v1
+- Tag: Athletic Bulk Tracker
 - Status: `prototype`
 - Type: `app`
 - Orientation: `square`
 - Year: (not set)
-- Live URL: https://benwassa.github.io/stark-v1/
-- Demo URL: https://benwassa.github.io/stark-v1/
-- Demo mode: `live`
-- Repo URL: https://github.com/BenWassa/stark-v1
-- Last verified: 2026-10-25
+- Live URL: https://stark-35c53.web.app
+- Demo URL: (not set)
+- Demo mode: `none`
+- Repo URL: https://github.com/BenWassa/STARK
+- Last verified: (not verified)
 - Image path: `assets/projects/STARK.png`
 - Image alt: STARK - Fitness PWA
 
 ## Core Description
-- Card description: The original STARK fitness dashboard for strength, endurance and recovery.
-- Portfolio summary: A data visualization PWA that unifies strength, endurance, mobility, and recovery into one elegant Fitness Index, complete with VO2 max and trend insights.
-- Full description: STARK v1 is the original fitness dashboard, now maintained at stark-v1. A new STARK app is in early development and has no portfolio demo yet. This version is a static Progressive Web App built with React and TailwindCSS, designed to turn physiological data into a clear visual story of fitness and recovery. It blends performance metrics, VO2 max estimation, and normative comparisons into an elegant offline dashboard that values transparency, simplicity, and privacy. All calculations are client-side, data is stored in IndexedDB, and users can install it as a PWA - no logins, no servers, just insight.
+- Card description: A mobile-first athletic bulk tracker for weight, strength and conditioning.
+- Portfolio summary: A mobile-first PWA for tracking an athletic bulk with daily weigh-ins, 7-day weight trends and weekly reviews that consider strength, conditioning and waist change.
+- Full description: STARK is a single-user athletic bulk tracker built with React, TypeScript, Tailwind and Firebase. It combines weight trends with strength workouts, runs and repeatable athletic tests, and offers optional weekly suggestions. The hosted app requires owner sign-in, and saving depends on privately configured Firestore rules.
 
 ## Technical Profile
-- Model: Client-Side Dashboard
-- Stack: `React`, `JavaScript`, `Tailwind`
+- Model: Single-User PWA
+- Stack: `React`, `TypeScript`, `Tailwind`, `Firebase`
 - Key features:
-- Fitness Metrics Dashboard
-- IndexedDB Storage
-- Animated UI
+- Weight Trends
+- Strength and Conditioning Logs
+- Weekly Review
 
 ## Theme
 - Primary: `#d4956d`
@@ -1579,10 +1630,10 @@ Source file: `static.md`
 
 # Static - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `static`
 
 ## Snapshot
@@ -1627,10 +1678,10 @@ Source file: `vox-v2.md`
 
 # Vox v2 - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `vox-v2`
 
 ## Snapshot
@@ -1675,10 +1726,10 @@ Source file: `vox.md`
 
 # Vox - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `vox`
 
 ## Snapshot
@@ -1725,10 +1776,10 @@ Source file: `wrestle.md`
 
 # Wrestle - Portfolio Project Record
 
-Generated: 2026-12-01T23:39:48.505Z
+Generated: 2026-12-01T23:52:32.989Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-4
-Commit: 6703f4f
+Branch: content/pushup-split-stark
+Commit: ba6669a
 Project slug: `wrestle`
 
 ## Snapshot

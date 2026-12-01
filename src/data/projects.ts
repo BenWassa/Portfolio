@@ -14,6 +14,7 @@ const statusPriority: Record<FeaturedProject['status'], number> = {
   active: 1,
   draft: 2,
   prototype: 3,
+  completed: 4,
 };
 
 /** Featured cards for one pillar: by status, then title. */

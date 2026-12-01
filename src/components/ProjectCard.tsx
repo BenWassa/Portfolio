@@ -17,6 +17,8 @@ const getStatusClasses = (status: ProjectStatus) => {
       return 'text-amber-400 bg-amber-500/10 border-amber-500/20';
     case 'prototype':
       return 'text-rose-400 bg-rose-500/10 border-rose-500/20';
+    case 'completed':
+      return 'text-zinc-400 bg-zinc-500/10 border-zinc-500/20';
     default:
       return 'text-gray-500 bg-gray-500/10 border-gray-500/20';
   }
@@ -30,6 +32,8 @@ const getStatusLabel = (status: ProjectStatus) => {
       return 'Draft';
     case 'prototype':
       return 'Prototype';
+    case 'completed':
+      return 'Completed';
     default:
       return 'Unknown';
   }
