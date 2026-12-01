@@ -227,7 +227,7 @@ export const projectsData: Project[] = [
     img: 'assets/projects/pushup-2027.png',
     alt: 'PushUp 2027 - Fitness App',
     theme: { primary: '#ef4444', secondary: '#b91c1c', tertiary: '#7f1d1d', bg: '#4c0519' },
-    status: 'draft',
+    status: 'prototype',
     type: 'app',
     orientation: 'square',
     tier: 'featured',
