@@ -1,9 +1,9 @@
 # Portfolio Project Docs Index
 
-Generated: 2026-10-25T17:00:43.724Z
+Generated: 2026-12-01T23:39:48.505Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-3
-Commit: 3e9f134
+Branch: chore/reverify-cards-4
+Commit: 6703f4f
 Total projects: 35
 
 This folder is auto-generated on build. Edit source project data in `src/js/project-descriptions.ts`.
@@ -18,15 +18,15 @@ This folder is auto-generated on build. Edit source project data in `src/js/proj
 | STARK | `featured` | `prototype` | `app` | `live` | 2026-10-25 | https://benwassa.github.io/stark-v1/ | [stark.md](stark.md) |
 | Vox | `featured` | `prototype` | `app` | `template` | — | https://benwassa.github.io/Vox_Showcase/ | [vox.md](vox.md) |
 | Punchbuggy | `featured` | `active` | `app` | `live` | 2026-10-02 | https://benwassa.github.io/punchbuggy/ | [punchbuggy.md](punchbuggy.md) |
-| Hearth | `featured` | `active` | `app` | `playbook` | 2026-10-02 | https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo | [hearth.md](hearth.md) |
+| Hearth | `featured` | `active` | `app` | `playbook` | 2026-12-01 | https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo | [hearth.md](hearth.md) |
 | PushUp Challenge | `featured` | `active` | `app` | `playbook` | 2026-10-25 | https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo | [pushup-challenge.md](pushup-challenge.md) |
 | Wrestle | `featured` | `active` | `app` | `playbook` | 2026-10-02 | https://benwassa.github.io/wrestlePWA/ | [wrestle.md](wrestle.md) |
 | Narrative | `featured` | `active` | `app` | `template` | — | https://benwassa.github.io/Narrative/ | [narrative.md](narrative.md) |
 | Morpheus | `featured` | `active` | `app` | `template` | — | https://benwassa.github.io/template-morpheus/ | [morpheus.md](morpheus.md) |
-| Argus | `featured` | `active` | `app` | `playbook` | 2026-10-25 | https://benwassa.github.io/argus/ | [argus.md](argus.md) |
+| Argus | `featured` | `active` | `app` | `playbook` | 2026-12-01 | https://benwassa.github.io/argus/ | [argus.md](argus.md) |
 | HAUS | `featured` | `active` | `app` | `playbook` | 2026-10-02 | https://benwassa.github.io/HAUS/ | [haus.md](haus.md) |
-| Flag | `featured` | `active` | `app` | `live` | 2026-10-25 | https://benwassa.github.io/flag/ | [flag.md](flag.md) |
-| Chef's Journal | `featured` | `active` | `app` | `playbook` | 2026-10-13 | https://benwassa.github.io/chefs-journal/ | [chef-s-journal.md](chef-s-journal.md) |
+| Flag | `featured` | `active` | `app` | `live` | 2026-12-01 | https://benwassa.github.io/flag/ | [flag.md](flag.md) |
+| Chef's Journal | `featured` | `active` | `app` | `playbook` | 2026-12-01 | https://benwassa.github.io/chefs-journal/ | [chef-s-journal.md](chef-s-journal.md) |
 | Ecological Constellation | `featured` | `active` | `app` | `none` | 2026-10-02 | https://benwassa.github.io/ecological-constellation/ | [ecological-constellation.md](ecological-constellation.md) |
 | Hermes | `featured` | `active` | `app` | `none` | 2026-10-25 | https://benwassa.github.io/Hermes/ | [hermes.md](hermes.md) |
 | Ares | `featured` | `active` | `psychology` | `none` | 2026-10-13 | https://benwassa.github.io/Ares/ | [ares.md](ares.md) |
