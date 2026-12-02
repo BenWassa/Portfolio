@@ -43,15 +43,6 @@ const LightPillar: React.FC<LightPillarProps> = ({
   const timeRef = useRef<number>(0);
   const [webGLSupported, setWebGLSupported] = useState<boolean>(true);
 
-  // Check WebGL support
-  useEffect(() => {
-    const canvas = document.createElement('canvas');
-    const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
-    if (!gl) {
-      setWebGLSupported(false);
-    }
-  }, []);
-
   useEffect(() => {
     if (!containerRef.current || !webGLSupported) return;
 
@@ -87,7 +78,7 @@ const LightPillar: React.FC<LightPillarProps> = ({
       high: {
         iterations: 80,
         waveIterations: 4,
-        pixelRatio: Math.min(window.devicePixelRatio, 2),
+        pixelRatio: Math.min(window.devicePixelRatio, 1),
         precision: 'highp',
         stepMultiplier: 1.0,
       },
@@ -117,8 +108,8 @@ const LightPillar: React.FC<LightPillarProps> = ({
       return;
     }
 
-    renderer.setSize(width, height);
     renderer.setPixelRatio(settings.pixelRatio);
+    renderer.setSize(width, height);
     container.appendChild(renderer.domElement);
     rendererRef.current = renderer;
 
@@ -384,7 +375,7 @@ const LightPillar: React.FC<LightPillarProps> = ({
         const newHeight = containerRef.current.clientHeight;
         rendererRef.current.setSize(newWidth, newHeight);
         materialRef.current.uniforms.uResolution.value.set(newWidth, newHeight);
-        if (motionPreference.matches) renderer.render(scene, camera);
+        if (motionPreference.matches && !document.hidden) renderer.render(scene, camera);
       }, 150);
     };
 

@@ -72,6 +72,15 @@
     @apply absolute whitespace-nowrap;
   }
 
+  .pillar-container:not(.has-active) .pillar-title::before {
+    content: '';
+    position: absolute;
+    inset: -80px -120px;
+    z-index: -1;
+    /* Soft falloff with no visible edge: darkens the photo only where the title sits. */
+    background: radial-gradient(closest-side, rgb(0 0 0 / 70%), rgb(0 0 0 / 45%) 55%, transparent);
+  }
+
   .pillar.active .pillar-title {
     @apply opacity-0 pointer-events-none;
   }

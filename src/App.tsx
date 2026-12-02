@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Pillar } from './components/Pillar';
 import { ProjectModal } from './components/ProjectModal';
 import type { FeaturedProject } from './types';
+import { pillarImages } from './data/pillarImages';
 import { useProjects } from './hooks/useProjects';
 
 const App: React.FC = () => {
@@ -93,7 +94,7 @@ const App: React.FC = () => {
           id="narrative"
           title="Narrative"
           subtitle="As Interface"
-          bgImage="https://images.unsplash.com/photo-1618331835717-801e976710b2?q=80&w=1000&auto=format&fit=crop"
+          bgImage={pillarImages.narrative}
           baseColor="#d4af37"
           throughline="Throughline 01"
           heading="Narrative as Interface"
@@ -112,7 +113,7 @@ const App: React.FC = () => {
           id="pwa"
           title="Systems"
           subtitle="Progressive Web Apps"
-          bgImage="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop"
+          bgImage={pillarImages.systems}
           baseColor="#3b82f6"
           throughline="Throughline 02"
           heading="Progressive Systems"
@@ -131,7 +132,7 @@ const App: React.FC = () => {
           id="psych"
           title="Psyche"
           subtitle="Into Experience"
-          bgImage="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=1000&auto=format&fit=crop"
+          bgImage={pillarImages.psyche}
           baseColor="#8b5cf6"
           throughline="Throughline 03"
           heading="Psychology into Experience"

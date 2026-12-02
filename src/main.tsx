@@ -1,9 +1,11 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import Onboarding from './Onboarding';
+import { pillarImages } from './data/pillarImages';
 // Tailwind/base styles are required for all routes (including glass demo)
 import './css/input.css';
-const App = React.lazy(() => import('./App'));
-const Onboarding = React.lazy(() => import('./Onboarding'));
+const loadApp = () => import('./App');
+const App = React.lazy(loadApp);
 const EmbedDemo = React.lazy(() => import('./EmbedDemo'));
 
 const loadingScreen = (
@@ -89,6 +91,16 @@ function OnboardingGate() {
   const [showApp, setShowApp] = React.useState(false);
   const [appVisible, setAppVisible] = React.useState(false);
 
+  React.useEffect(() => {
+    const timeout = window.setTimeout(() => {
+      preloadApp();
+      for (const url of Object.values(pillarImages)) {
+        new Image().src = url;
+      }
+    }, 200);
+    return () => window.clearTimeout(timeout);
+  }, []);
+
   const handleExitComplete = () => {
     setShowApp(true);
     requestAnimationFrame(() => setAppVisible(true));
@@ -96,7 +108,7 @@ function OnboardingGate() {
 
   return (
     <div className="min-h-screen">
-      {!showApp && <Onboarding onExitComplete={handleExitComplete} />}
+      {!showApp && <Onboarding onExitStart={preloadApp} onExitComplete={handleExitComplete} />}
       {showApp ? (
         <div
           className={`min-h-screen transition-opacity duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
@@ -108,4 +120,9 @@ function OnboardingGate() {
       ) : null}
     </div>
   );
+}
+
+function preloadApp() {
+  // React.lazy owns loading state if the visitor enters before the warmup finishes.
+  void loadApp().catch(() => {});
 }
