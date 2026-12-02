@@ -9,6 +9,34 @@ const requireAll = args.has('--require-all');
 const portfolioPath = path.join(process.cwd(), 'src/js/project-descriptions.ts');
 const contextsDir = path.join(process.cwd(), 'llm-project-contexts');
 
+const secondaryContexts = new Map([
+  ['LLM_PROJECT_CONTEXT_HEARTHMVP.md', 'hearth'], // Superseded by hearth_v2.
+  ['LLM_PROJECT_CONTEXT_NARRATIVE_TEMPLATE.md', 'narrative'], // Approved Narrative sample demo.
+  ['LLM_PROJECT_CONTEXT_TEMPLATE_HEARTH.md', 'hearth'], // Archived; hearth_v2 has its own demo mode.
+  ['LLM_PROJECT_CONTEXT_TEMPLATE_MORPHEUS.md', 'morpheus'], // Approved Morpheus sample demo.
+  ['LLM_PROJECT_CONTEXT_TEMPLATE_PUSHUP.md', 'pushupchallenge'], // Retiring; the card uses the real repo's demo.
+  ['LLM_PROJECT_CONTEXT_VOX_SHOWCASE.md', 'vox'], // Vox's live demo is hosted in the showcase repo.
+  ['LLM_PROJECT_CONTEXT_WRESTLE_TEMPLATE.md', 'wrestle'], // Superseded by the wrestlePWA demo build.
+]);
+
+const alternatePortfolioUrls = new Map([
+  // The Morpheus card opens the approved sample demo.
+  [
+    'LLM_PROJECT_CONTEXT_MORPHEUS_DREAM_ARCHIVE.md',
+    ['https://benwassa.github.io/morpheus-dream-archive', 'https://benwassa.github.io/template-morpheus'],
+  ],
+  // The Orpheus index entry opens the source repository.
+  [
+    'LLM_PROJECT_CONTEXT_ORPHEUS.md',
+    ['https://benwassa.github.io/orpheus', 'https://github.com/BenWassa/orpheus'],
+  ],
+  // The Vox card opens the live showcase demo.
+  [
+    'LLM_PROJECT_CONTEXT_VOX.md',
+    ['https://benwassa.github.io/Vox', 'https://benwassa.github.io/Vox_Showcase'],
+  ],
+]);
+
 const normalize = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, '');
 
 const cleanField = (value) => value.replace(/^`|`$/g, '').trim();
@@ -83,6 +111,7 @@ const requiredPatterns = [
 
 const issues = [];
 const contextByProjectKey = new Map();
+const secondaryProjectKeys = new Set();
 
 for (const fileName of contextFiles) {
   const filePath = path.join(contextsDir, fileName);
@@ -103,6 +132,11 @@ for (const fileName of contextFiles) {
 
   const projectName = cleanField(projectNameMatch[1]);
   const key = normalize(projectName);
+  if (secondaryContexts.get(fileName) === key) {
+    secondaryProjectKeys.add(key);
+    continue;
+  }
+
   const productionUrlMatch = body.match(/^- Production app:\s*(.+)$/m);
   const productionUrl = productionUrlMatch ? normalizeUrl(productionUrlMatch[1]) : null;
 
@@ -128,20 +162,25 @@ for (const context of contextByProjectKey.values()) {
   }
 
   const portfolioUrl = normalizeUrl(project.href);
-  if (context.productionUrl && portfolioUrl && context.productionUrl !== portfolioUrl) {
+  const [expectedProductionUrl, expectedPortfolioUrl] =
+    alternatePortfolioUrls.get(context.fileName) ?? [];
+  if (
+    context.productionUrl &&
+    portfolioUrl &&
+    context.productionUrl !== portfolioUrl &&
+    !(context.productionUrl === expectedProductionUrl && portfolioUrl === expectedPortfolioUrl)
+  ) {
     issues.push(
       `${context.fileName}: production URL mismatch for "${project.title}" (context=${context.productionUrl}, portfolio=${portfolioUrl}).`
     );
   }
 }
 
-if (requireAll) {
-  for (const project of portfolioProjects) {
-    if (!contextByProjectKey.has(project.key)) {
-      issues.push(
-        `Missing context file for "${project.title}" (expected in llm-project-contexts/ with "- Project name: ${project.title}").`
-      );
-    }
+for (const project of portfolioProjects) {
+  if ((requireAll || secondaryProjectKeys.has(project.key)) && !contextByProjectKey.has(project.key)) {
+    issues.push(
+      `Missing context file for "${project.title}" (expected in llm-project-contexts/ with "- Project name: ${project.title}").`
+    );
   }
 }
 
