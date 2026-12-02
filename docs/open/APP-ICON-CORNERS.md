@@ -8,6 +8,12 @@ updated: 2026-12-01
 
 # App icon corners and dimensions
 
+**2026-12-01 status:** The owner paused corner rounding under #35 until every app has a
+real icon. The owner will supply icons for Vox, Ares and Iris. PR #73 merged the real Hermes icon.
+PR #75 merged the app icon batch with V/A/I placeholders for Vox/Ares/Iris and no new corner
+masks. PRs #70 and #71 closed unmerged, superseded by #75. Issues #68 and #69 are closed.
+The audit below records the earlier corner treatments.
+
 The square (app) cards show each app's icon. This page retains the initial audit and diagnoses,
 with the actual 21-card audit output captured from the combined approved PR #66 / #67 branch.
 PR #66 merged on 2026-10-25. The Hermes row reflects the issue #68 follow-up.
@@ -64,7 +70,7 @@ The full auditor reads **21** cards whose source metadata says `orientation: 'sq
 - **Ares:** 0.0%; explicitly **landscape project artwork**, not a square app icon. Its `orientation: 'square'` data value needs separate card-layout review. Do not modify artwork for this audit.
 - **Iris:** 14.7%; also explicitly **landscape project artwork**, not a square app icon, despite `orientation: 'square'`. Do not modify artwork for this audit.
 
-The temporary experiment of making the full audit a mandatory PR check failed on these five previously unscoped entries; that workflow change was reverted. The 16 approved target assets passed the same CI audit output. Keep issue #35 open until the two remaining app icons are reviewed and landscape card metadata is reconciled. The rest of PR #67 retains existing artwork.
+The temporary experiment of making the full audit a mandatory PR check failed on these five previously unscoped entries; that workflow change was reverted. The 16 approved target assets passed the same CI audit output. See the status above for the current #35 criteria. The rest of PR #67 retains existing artwork.
 
 ## Historical diagnoses from the original audit (before corrections)
 
@@ -83,7 +89,7 @@ masked it to 22.5%, without any upscale or redesign. This fix is now merged into
 
 These originally carried transparent margins or soft shadows baked into their PNGs. The five
 were corrected in approved [PR #67](https://github.com/BenWassa/Portfolio/pull/67), with a
-[202px/90px visual preview](https://github.com/BenWassa/Portfolio/blob/fix/icon-padding-main-review/docs/open/ICON-PADDING-BATCH2-PREVIEW.png).
+[202px/90px visual preview](ICON-PADDING-BATCH2-PREVIEW.png).
 The original measurements below explain why the change was necessary. Hearth retains its light
 artwork; a separate dark-mode redesign has been deferred.
 
@@ -160,7 +166,7 @@ Update this table as icons land. "Source" is where the final 1024 square is re-c
 | Macht | re-mask at 22.5% | `logo_fullpic.png` | not started |
 | Punchbuggy | correct padding, art retained | existing portfolio app icon | approved correction in PR #67 |
 | PushUp Challenge | correct padding, art retained | existing portfolio app icon | approved correction in PR #67 |
-| Hermes | rasterize at 1024 with a 22.5% mask | [official PWA SVG](https://raw.githubusercontent.com/BenWassa/Hermes/main/docs/icons/icon-512.svg) | passes audit. [200px and 90px comparison](HERMES-ICON-BEFORE-AFTER.png) |
+| Hermes | rasterize at 1024 with a 22.5% mask | [official PWA SVG](https://raw.githubusercontent.com/BenWassa/Hermes/main/docs/icons/icon-512.svg) | passes audit. [200px and 90px comparison](../closed/HERMES-ICON-BEFORE-AFTER.png) |
 | STARK, Vox, Wrestle, Narrative, HAUS | corner re-mask at 22.5%, art unchanged | the card's own PNG | merged via clean replacement PR #62 on 2026-10-25 (`scripts/standardize-app-icons.mjs`); obsolete PR #56 closed unmerged |
 | Hearth, Chef's Journal, Morpheus | correct padding, art retained | existing portfolio PNGs | approved corrections in PR #67; Hearth dark redesign excluded |
 | Ares, Iris | correct mistaken square classification; leave artwork alone | existing portfolio landscape art | excluded from icon changes; metadata/layout requires separate review |

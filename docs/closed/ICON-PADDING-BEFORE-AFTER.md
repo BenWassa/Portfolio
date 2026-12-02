@@ -1,4 +1,14 @@
-# App icon standardization — five-icon before/after review
+---
+status: closed
+lane: standard
+issues: [35]
+owner: Ben
+updated: 2026-12-01
+---
+
+Closed 2026-12-01: PR #75 superseded this visual review. [Issue #35 tracking](../open/APP-ICON-CORNERS.md) records the pause on corner rounding.
+
+# App icon standardization: five-icon before/after review
 
 **Portfolio issue:** [#35](https://github.com/BenWassa/Portfolio/issues/35) · **Draft PR:** [#67](https://github.com/BenWassa/Portfolio/pull/67)
 
@@ -21,4 +31,4 @@ This review compares the existing square app assets on [`main` at 1c8775d4](http
 - [x] Final-head PR checks passed.
 - [ ] After PR #66 is approved/merged, reconcile the overlapping `APP-ICON-CORNERS.md` audit table before merging #67; rerun the complete 16-card audit.
 
-Related independent [drop before/after review](https://github.com/BenWassa/Portfolio/blob/fix/drop-icon-1024/docs/open/DROP-ICON-1024-PREVIEW.png) is on draft PR #66. **Landscape artwork and Hearth dark-mode redesign are excluded.**
+Related independent [drop before/after review](DROP-ICON-1024-PREVIEW.png) was prepared for PR #66. **Landscape artwork and Hearth dark-mode redesign are excluded.**

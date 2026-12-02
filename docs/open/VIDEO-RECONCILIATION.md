@@ -3,7 +3,7 @@ status: open
 lane: opus-recommendation
 issues: [25, 36, 44, 45]
 owner: Ben
-updated: 2026-10-25
+updated: 2026-12-01
 ---
 
 # Launch-video ("brag") reconciliation: #36, #45, and the video part of #44
@@ -13,6 +13,12 @@ numbers below were measured from the git objects of `origin/content/brag-videos-
 `origin/content/brag-videos` (#45) and `origin/content/refresh-integration` (#44), and from
 `ffprobe` / `ffmpeg` runs on a throwaway sparse checkout of #36's `brag/` tree (since removed).
 Where something is inference rather than measurement it says so.
+
+## Status, 2026-12-01
+
+Hermes v6, Hearth v5 and HAUS v2 were extracted for owner review. The owner approved
+the separate `portfolio-media` repo, which was created private pending the music licence
+check. All use is noncommercial.
 
 ## Decision log
 
