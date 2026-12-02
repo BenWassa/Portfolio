@@ -1,9 +1,9 @@
 # Iris - Portfolio Project Record
 
-Generated: 2026-10-25T16:27:05.434Z
+Generated: 2026-12-01T23:57:48.341Z
 Source: `src/js/project-descriptions.ts`
-Branch: chore/reverify-cards-2
-Commit: 78f0b2c
+Branch: content/pushup-split-stark
+Commit: 960d0e8
 Project slug: `iris`
 
 ## Snapshot

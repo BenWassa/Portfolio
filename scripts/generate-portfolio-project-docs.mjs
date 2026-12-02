@@ -64,6 +64,8 @@ const toSlug = (title) =>
 
 const toDocName = (title) => `${toSlug(title)}.md`;
 
+const statusLabel = (status) => (status === 'completed' ? 'Completed' : status ?? 'n/a');
+
 const renderProjectDoc = ({ project, description, generatedAt, commit, branch }) => {
   const slug = toSlug(project.title);
   const stack = (project.techSpecs?.stack || []).map((item) => `\`${item}\``).join(', ') || 'N/A';
@@ -83,7 +85,7 @@ Project slug: \`${slug}\`
 - Title: ${project.title}
 - Tier: \`${na(project.tier)}\`
 - Tag: ${na(project.tag)}
-- Status: \`${na(project.status)}\`
+- Status: \`${statusLabel(project.status)}\`
 - Type: \`${project.type}\`
 - Orientation: \`${na(project.orientation)}\`
 - Year: ${project.year ?? '(not set)'}
@@ -118,7 +120,7 @@ const renderIndexDoc = ({ projects, generatedAt, commit, branch }) => {
   const rows = projects
     .map(
       (p) =>
-        `| ${p.title} | \`${p.tier ?? 'n/a'}\` | \`${p.status ?? 'n/a'}\` | \`${p.type}\` | \`${
+        `| ${p.title} | \`${p.tier ?? 'n/a'}\` | \`${statusLabel(p.status)}\` | \`${p.type}\` | \`${
           p.demoMode ?? 'n/a'
         }\` | ${p.lastVerified || '—'} | ${p.href || '(not set)'} | [${toDocName(p.title)}](${toDocName(p.title)}) |`
     )

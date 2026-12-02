@@ -50,7 +50,7 @@ const projects = {
 let activePillarId = null;
 
 // Sort projects by status
-const statusOrder = { active: 1, draft: 2, prototype: 3 };
+const statusOrder = { active: 1, draft: 2, prototype: 3, completed: 4 };
 Object.keys(projects).forEach((key) => {
   projects[key].sort((a, b) => statusOrder[a.status] - statusOrder[b.status]);
 });
@@ -104,6 +104,9 @@ function renderList(key, items) {
     } else if (item.status === 'prototype') {
       statusColorClass = 'text-rose-400 bg-rose-500/10 border-rose-500/20';
       statusLabel = 'Prototype';
+    } else if (item.status === 'completed') {
+      statusColorClass = 'text-zinc-400 bg-zinc-500/10 border-zinc-500/20';
+      statusLabel = 'Completed';
     }
 
     card.innerHTML = `

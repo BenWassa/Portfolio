@@ -1,4 +1,4 @@
-export type ProjectStatus = 'active' | 'draft' | 'prototype';
+export type ProjectStatus = 'active' | 'draft' | 'prototype' | 'completed';
 export type ProjectType = 'narrative' | 'app' | 'psychology';
 export type ProjectOrientation = 'landscape' | 'square';
 

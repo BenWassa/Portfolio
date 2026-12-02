@@ -114,24 +114,22 @@ export const projectsData: Project[] = [
   },
   {
     title: 'STARK',
-    tag: 'Fitness Intelligence · v1',
-    desc: 'The original STARK fitness dashboard for strength, endurance and recovery.',
-    href: 'https://benwassa.github.io/stark-v1/',
-      demoUrl: 'https://benwassa.github.io/stark-v1/',
-    img: 'assets/projects/STARK.png',
+    tag: 'Athletic Bulk Tracker',
+    desc: 'A mobile-first athletic bulk tracker for weight, strength and conditioning.',
+    href: 'https://stark-35c53.web.app',
+      img: 'assets/projects/STARK.png',
     alt: 'STARK - Fitness PWA',
     theme: { primary: '#d4956d', secondary: '#b06a3a', tertiary: '#8b5c3c', bg: '#3d2a1f' },
     status: 'prototype',
     type: 'app',
     orientation: 'square',
     tier: 'featured',
-    repoUrl: 'https://github.com/BenWassa/stark-v1',
-    demoMode: 'live',
-    lastVerified: '2026-10-25',
+    repoUrl: 'https://github.com/BenWassa/STARK',
+    demoMode: 'none',
     techSpecs: {
-      model: 'Client-Side Dashboard',
-      stack: ['React', 'JavaScript', 'Tailwind'],
-      features: ['Fitness Metrics Dashboard', 'IndexedDB Storage', 'Animated UI'],
+      model: 'Single-User PWA',
+      stack: ['React', 'TypeScript', 'Tailwind', 'Firebase'],
+      features: ['Weight Trends', 'Strength and Conditioning Logs', 'Weekly Review'],
     },
   },
   {
@@ -207,7 +205,7 @@ export const projectsData: Project[] = [
     img: 'assets/projects/pushup.png',
     alt: 'PushUp - Fitness App',
     theme: { primary: '#ef4444', secondary: '#b91c1c', tertiary: '#7f1d1d', bg: '#4c0519' },
-    status: 'active',
+    status: 'completed',
     type: 'app',
     orientation: 'square',
     tier: 'featured',
@@ -218,6 +216,27 @@ export const projectsData: Project[] = [
       model: 'Community Tracker',
       stack: ['React', 'Firebase'],
       features: ['Leaderboard', 'Community Progress Tracking'],
+    },
+  },
+  {
+    title: 'PushUp 2027',
+    tag: 'Fitness Challenge App',
+    desc: 'A personal push-up tracker for the annual challenge: quick logging, history and past-year records.',
+    href: 'https://pushup2025-df07b.web.app/?mode=demo',
+    demoUrl: 'https://pushup2025-df07b.web.app/?mode=demo',
+    img: 'assets/projects/pushup-2027.png',
+    alt: 'PushUp 2027 - Fitness App',
+    theme: { primary: '#ef4444', secondary: '#b91c1c', tertiary: '#7f1d1d', bg: '#4c0519' },
+    status: 'prototype',
+    type: 'app',
+    orientation: 'square',
+    tier: 'featured',
+    repoUrl: 'https://github.com/BenWassa/the-pushup-challenge-2025',
+    demoMode: 'playbook',
+    techSpecs: {
+      model: 'Personal Tracker',
+      stack: ['React', 'Firebase'],
+      features: ['Quick Logging', '30-Day History', 'Past-Year Records'],
     },
   },
   {
@@ -697,8 +716,8 @@ export const projectDescriptions: ProjectDescriptions = {
 
   stark: {
     portfolio:
-      'A data visualization PWA that unifies strength, endurance, mobility, and recovery into one elegant Fitness Index, complete with VO2 max and trend insights.',
-    full: 'STARK v1 is the original fitness dashboard, now maintained at stark-v1. A new STARK app is in early development and has no portfolio demo yet. This version is a static Progressive Web App built with React and TailwindCSS, designed to turn physiological data into a clear visual story of fitness and recovery. It blends performance metrics, VO2 max estimation, and normative comparisons into an elegant offline dashboard that values transparency, simplicity, and privacy. All calculations are client-side, data is stored in IndexedDB, and users can install it as a PWA - no logins, no servers, just insight.',
+      'A mobile-first PWA for tracking an athletic bulk with daily weigh-ins, 7-day weight trends and weekly reviews that consider strength, conditioning and waist change.',
+    full: 'STARK is a single-user athletic bulk tracker built with React, TypeScript, Tailwind and Firebase. It combines weight trends with strength workouts, runs and repeatable athletic tests, and offers optional weekly suggestions. The hosted app requires owner sign-in, and saving depends on privately configured Firestore rules.',
   },
 
   drop: {
@@ -722,6 +741,12 @@ export const projectDescriptions: ProjectDescriptions = {
     portfolio:
       'A time-bound fitness app supporting the Pushup Challenge with tracking and community accountability.',
     full: 'PushUp Challenge is a specialized app built for the annual Pushup Challenge. It provides clean tracking of daily progress, community leaderboards, and sustainable progression without gamification. Designed for participants who take the challenge seriously and want transparent data.',
+  },
+
+  pushup2027: {
+    portfolio:
+      'A personal tracker for the annual Push-Up Challenge, with large quick-log buttons, a rolling 30-day history and read-only records of past years.',
+    full: 'PushUp 2027 is a mobile-first tracker for training and the annual Push-Up Challenge. It records sets, shows a rolling 30-day history and keeps past years available as read-only records. The demo uses fictional progress and resets on reload.',
   },
 
   wrestle: {

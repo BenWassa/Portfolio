@@ -32,6 +32,7 @@ const STATUS_GROUPS: {
   { status: 'active', label: 'Active', line: 'from-emerald-500/50', text: 'text-emerald-400' },
   { status: 'draft', label: 'Draft', line: 'from-amber-500/50', text: 'text-amber-400' },
   { status: 'prototype', label: 'Prototype', line: 'from-amber-600/50', text: 'text-amber-500' },
+  { status: 'completed', label: 'Completed', line: 'from-zinc-500/50', text: 'text-zinc-400' },
 ];
 
 export const Pillar: React.FC<PillarProps> = ({

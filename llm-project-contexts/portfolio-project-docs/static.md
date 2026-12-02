@@ -1,9 +1,9 @@
 # Static - Portfolio Project Record
 
-Generated: 2026-10-24T13:37:33.549Z
+Generated: 2026-12-01T23:57:48.341Z
 Source: `src/js/project-descriptions.ts`
-Branch: release/portfolio-refresh-1
-Commit: 0813d5b
+Branch: content/pushup-split-stark
+Commit: 960d0e8
 Project slug: `static`
 
 ## Snapshot
