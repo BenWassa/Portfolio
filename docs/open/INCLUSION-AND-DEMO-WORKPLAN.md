@@ -3,7 +3,7 @@ status: open
 lane: opus
 issues: [8, 9, 10, 12, 13, 14, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 31]
 owner: Ben
-updated: 2026-10-24
+updated: 2026-12-01
 ---
 
 # Inclusion + demo workplan
@@ -180,7 +180,7 @@ Gate 0  card design questions (later) · FamilyPlan Pages off ✅ · HAUS publis
 Gate 1  WS1 Foundation        #5 Pages Actions · #13 schema v2 · #12 two-tier IA
           └─ unblocks ─►  WS3 Cards (writing into a schema about to change is the main waste risk)
 WS2 Demo enablement   independent of WS1 — separate repos, can start now
-WS4 Brag videos       DEFERRED by Ben (2026-10-02) — revisit later
+WS4 Brag videos       ACTIVE per owner (2026-12-01); finals in owner review
 WS5 Index tier        needs #12 only
 WS6 Staleness CI #14  needs #13 (`repoUrl`, `lastVerified`)
 ```
@@ -190,7 +190,7 @@ WS6 Staleness CI #14  needs #13 (`repoUrl`, `lastVerified`)
 | **WS1 Foundation** | Pages → Actions, schema v2, two-tier IA, adopt rulings as the source for `tier`/`demoMode` | #5 #12 #13 | Sequential, 1 opus agent |
 | **WS2 Demo enablement** | Per-repo changes in §3, each verified against the deployed URL | #21 + new | One agent per repo, fully parallel |
 | **WS3 Cards** | Copy + `techSpecs` + screenshot for the 24 additions and the 5 retargeted cards | #17 #18 | One agent per card after WS1; opus writes, standard captures |
-| **WS4 Brag videos** | Hermes, hearth_v2, third chosen by Ben (few projects only) | new | One agent per video |
+| **WS4 Brag videos** | Hermes, hearth_v2, HAUS | new | One agent per video |
 | **WS5 Index tier** | 10 index lines (name, one-liner, year, link). **Written 2026-10-13, branch `content/index-tier`** (see "WS5" below) | #12 | One agent |
 | **WS6 Staleness CI** | `repoUrl` vs `lastVerified`, HTTP check on every link | #14 | One standard agent after #13 |
 
@@ -234,16 +234,17 @@ Left for others: require `pr-quality` in branch rules after its first green run 
 add `context:check` once `llm-project-contexts/` duplicates are cleaned up; mobile/desktop
 layout check needs a headless-browser dependency (follow-up); external-link scan is #14.
 
-### Brag videos (WS4) — deferred
+### Brag videos (WS4)
 
-**Deferred by Ben, 2026-10-02: leave for later.** No agent work. Notes kept for when it resumes.
+**Active per owner, 2026-12-01.** Thirteen videos were rendered October 3–4. Hermes v6,
+Hearth v5 and HAUS v2 were extracted for owner review. See [video reconciliation](VIDEO-RECONCILIATION.md).
 
-**Demos and videos are separate things.** Demos are live, interactive, testable iframes (the `demo` ruling). Brag videos are extra, for a few projects Ben picks, and never replace a demo. Requested: Hermes, hearth_v2, one more. Fit with the rulings:
+**Demos and videos are separate things.** Demos are live, interactive, testable iframes (the `demo` ruling). Brag videos are extra, for a few projects Ben picks, and never replace a demo. Projects in review:
 
 - **Hermes** is ruled `link` and its published page is a static, self-updating, zero-auth artifact
-  — the video shows the pipeline is alive without needing a demo mode.
+  with a video planned separately from the live site.
 - **hearth_v2** is the reference playbook demo; the video complements the iframe.
-- **Third:** Ben has not chosen. Do not pick for him.
+- **HAUS** has a v2 cut in owner review.
 
 **Tool:** [`latent-spaces/brag`](https://github.com/latent-spaces/brag) (MIT, public, pushed
 2026-10-01) — an agent skill that turns the project in the current directory into a ~20s launch
@@ -299,11 +300,13 @@ card still shows the "PROJECT VOX" art.
 ## Follow-through, 2026-10-13
 
 Current execution state and pending approvals are in the "Release 1 candidate" section below and
-in `HOUSEKEEPING-2026-10-24.md`. The 2026-10-13 snapshot is archived at
+in the [October 24 housekeeping audit](../closed/HOUSEKEEPING-2026-10-24.md). The 2026-10-13 snapshot is archived at
 `docs/closed/STATUS-2026-10-13.md`.
 FamilyPlan Pages is now actually disabled; a synthetic-build PR is prepared. The
-liebestraum rotation remains blocked by GCP IAM permissions. STARK refers to the
-migrated `stark-v1` product; the new `stark` app is deferred until a demo is ready.
+liebestraum rotation remains blocked by GCP IAM permissions.
+
+**STARK, 2026-12-01:** Open PR #76 points the card at the new site. STARK still needs
+a [playbook demo mode](../DEMO_STATE_PLAYBOOK.md), and an issue is being filed in the STARK repo.
 Vox remains a sample CSV-table showcase, with corrected claims. Narrative/Morpheus
 exceptions are now documented in CLAUDE.md and DEMO-MODE-METHODS.md.
 

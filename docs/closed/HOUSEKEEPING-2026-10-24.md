@@ -1,10 +1,12 @@
 ---
-status: open
+status: closed
 lane: standard
 issues: [47]
 owner: Ben
-updated: 2026-10-24
+updated: 2026-12-01
 ---
+
+Closed 2026-12-01: issue #47 is closed and Release 1 (#53) has merged. This audit records the pre-release state.
 
 # Housekeeping audit, 2026-10-24 (#47)
 
