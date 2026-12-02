@@ -30,6 +30,7 @@ const styleTag = `
 `;
 
 type OnboardingProps = {
+  onExitStart: () => void;
   onExitComplete: () => void;
 };
 
@@ -37,7 +38,7 @@ const pillClassName =
   'text-[10px] font-mono uppercase tracking-[0.2em] text-zinc-200 bg-black/40 px-2 py-1 rounded-full border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.35)] backdrop-blur-sm';
 const dividerClassName = 'h-px w-6 bg-white/10';
 
-const Onboarding: React.FC<OnboardingProps> = ({ onExitComplete }) => {
+const Onboarding: React.FC<OnboardingProps> = ({ onExitStart, onExitComplete }) => {
   const [isLeaving, setIsLeaving] = useState(false);
   const leaveTimeoutRef = useRef<number | null>(null);
 
@@ -51,10 +52,9 @@ const Onboarding: React.FC<OnboardingProps> = ({ onExitComplete }) => {
   }, []);
 
   const handleEnter = () => {
+    if (leaveTimeoutRef.current !== null) return;
     setIsLeaving(true);
-    if (leaveTimeoutRef.current !== null) {
-      window.clearTimeout(leaveTimeoutRef.current);
-    }
+    onExitStart();
 
     leaveTimeoutRef.current = window.setTimeout(() => {
       localStorage.setItem('portfolio_last_visit', new Date().toISOString());
