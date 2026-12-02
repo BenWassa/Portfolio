@@ -1,9 +1,9 @@
 # Hearth - Portfolio Project Record
 
-Generated: 2026-12-03T00:54:58.835Z
+Generated: 2026-12-03T01:10:11.126Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/landscape-previews
-Commit: cd17155
+Branch: unknown
+Commit: 2c760c6
 Project slug: `hearth`
 
 ## Snapshot
@@ -16,6 +16,7 @@ Project slug: `hearth`
 - Year: (not set)
 - Live URL: https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo
 - Demo URL: https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo
+- Launch video: https://benwassa.github.io/portfolio-videos/hearth.mp4
 - Demo mode: `playbook`
 - Repo URL: https://github.com/BenWassa/hearth_v2
 - Last verified: 2026-12-01

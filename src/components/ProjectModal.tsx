@@ -450,6 +450,62 @@ const SquareImageModal: React.FC<{ project: FeaturedProject; onClose: () => void
   );
 };
 
+const LaunchVideo = ({
+  title,
+  video,
+}: {
+  title: string;
+  video: NonNullable<FeaturedProject['video']>;
+}) => {
+  const playerRef = useRef<HTMLVideoElement>(null);
+  const [started, setStarted] = React.useState(false);
+
+  return (
+    <figure className="mb-8 shrink-0">
+      <div
+        className={`relative mx-auto w-full overflow-hidden rounded-lg bg-black ${
+          video.orientation === 'portrait' ? 'aspect-[9/16] max-w-[min(11.25rem,28dvh)]' : 'aspect-video'
+        }`}
+      >
+        <video
+          ref={playerRef}
+          className="absolute inset-0 h-full w-full object-contain"
+          poster={video.poster}
+          preload="none"
+          controls={started}
+          playsInline
+          tabIndex={started ? 0 : -1}
+          aria-label={`${title} launch video`}
+        />
+        {!started && (
+          <button
+            type="button"
+            className="absolute inset-0 grid place-items-center focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
+            aria-label={`Play ${title} launch video`}
+            onClick={() => {
+              const player = playerRef.current;
+              if (!player) return;
+              player.src = video.src;
+              setStarted(true);
+              player.focus();
+              void player.play().catch(() => {
+                // The native controls remain available if playback fails.
+              });
+            }}
+          >
+            <span className="rounded-full bg-black/80 px-4 py-2 text-sm font-semibold text-white">
+              ▶ Play launch video
+            </span>
+          </button>
+        )}
+      </div>
+      {video.credit && (
+        <figcaption className="mt-2 text-center text-xs text-zinc-400">{video.credit}</figcaption>
+      )}
+    </figure>
+  );
+};
+
 // --- Component: Square Modal — Live Embed variant ---
 const SquareEmbedModal: React.FC<{ project: FeaturedProject; onClose: () => void }> = ({ project, onClose }) => {
   const [iframeLoaded, setIframeLoaded] = React.useState(false);
@@ -564,6 +620,7 @@ const SquareEmbedModal: React.FC<{ project: FeaturedProject; onClose: () => void
         <div className="mb-8">
           <FormattedDescription text={project.fullDesc || project.desc} />
         </div>
+        {project.video && <LaunchVideo key={project.video.src} title={project.title} video={project.video} />}
         <SystemSpecs techSpecs={project.techSpecs} />
         {project.href ? (
           <div className="mt-8 pt-6 border-t border-white/10 flex flex-col gap-3">

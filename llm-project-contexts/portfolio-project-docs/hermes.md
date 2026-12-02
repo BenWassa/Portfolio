@@ -1,9 +1,9 @@
 # Hermes - Portfolio Project Record
 
-Generated: 2026-12-03T00:54:58.835Z
+Generated: 2026-12-03T01:10:11.126Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/landscape-previews
-Commit: cd17155
+Branch: unknown
+Commit: 2c760c6
 Project slug: `hermes`
 
 ## Snapshot
@@ -16,6 +16,7 @@ Project slug: `hermes`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/Hermes/
 - Demo URL: https://benwassa.github.io/Hermes/
+- Launch video: https://benwassa.github.io/portfolio-videos/hermes.mp4
 - Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/Hermes
 - Last verified: 2026-10-25

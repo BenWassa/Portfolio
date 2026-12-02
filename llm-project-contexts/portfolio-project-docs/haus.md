@@ -1,9 +1,9 @@
 # HAUS - Portfolio Project Record
 
-Generated: 2026-12-03T00:54:58.835Z
+Generated: 2026-12-03T01:10:11.126Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/landscape-previews
-Commit: cd17155
+Branch: unknown
+Commit: 2c760c6
 Project slug: `haus`
 
 ## Snapshot
@@ -16,6 +16,7 @@ Project slug: `haus`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/HAUS/
 - Demo URL: https://benwassa.github.io/HAUS/
+- Launch video: https://benwassa.github.io/portfolio-videos/haus.mp4
 - Demo mode: `playbook`
 - Repo URL: https://github.com/BenWassa/HAUS
 - Last verified: 2026-10-02

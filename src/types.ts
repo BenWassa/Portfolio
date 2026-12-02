@@ -59,6 +59,12 @@ export type FeaturedProject = ProjectBase & {
   tag: string;
   fullDesc?: string;
   demoUrl?: string; // Optional: renders a live iframe embed inside the modal instead of the static screenshot
+  video?: {
+    src: string;
+    poster: string;
+    credit?: string;
+    orientation: 'landscape' | 'portrait';
+  };
   img: string;
   alt: string;
   theme: ProjectTheme;

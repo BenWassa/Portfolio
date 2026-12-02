@@ -91,7 +91,7 @@ Project slug: \`${slug}\`
 - Year: ${project.year ?? '(not set)'}
 - Live URL: ${project.href || '(not set)'}
 - Demo URL: ${project.demoUrl || '(not set)'}
-- Demo mode: \`${na(project.demoMode)}\`
+${project.video ? `- Launch video: ${project.video.src}\n` : ''}- Demo mode: \`${na(project.demoMode)}\`
 - Repo URL: ${project.repoUrl || '(not set)'}
 - Last verified: ${project.lastVerified || '(not verified)'}
 - Image path: \`${na(project.img)}\`
