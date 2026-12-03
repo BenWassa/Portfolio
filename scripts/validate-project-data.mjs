@@ -196,6 +196,13 @@ const validateEntry = (entry, label, seen) => {
       );
     }
   }
+  const { verifyPath } = entry;
+  if (
+    verifyPath !== undefined &&
+    (!isNonEmptyString(verifyPath) || verifyPath.startsWith('/') || verifyPath.includes('..'))
+  ) {
+    err(where, "verifyPath must be a non-empty repo-relative path with no leading '/' or '..'");
+  }
   if (entry.demoMode !== undefined && !DEMO_MODES.includes(entry.demoMode)) {
     err(
       where,

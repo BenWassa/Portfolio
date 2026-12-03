@@ -212,6 +212,8 @@ export const projectsData: Project[] = [
     repoUrl: 'https://github.com/BenWassa/the-pushup-challenge-2025',
     demoMode: 'playbook',
     lastVerified: '2026-10-25',
+    // The legacy Pages build rewrites this file on every rebuild.
+    verifyPath: 'docs/index.html',
     techSpecs: {
       model: 'Community Tracker',
       stack: ['React', 'Firebase'],

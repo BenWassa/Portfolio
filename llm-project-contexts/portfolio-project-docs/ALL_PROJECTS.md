@@ -1,6 +1,6 @@
 # Portfolio Project Records (Compiled)
 
-Generated: 2026-12-01T23:57:48.644Z
+Generated: 2026-12-03T00:06:49.369Z
 Source folder: `llm-project-contexts/portfolio-project-docs/`
 Total project docs: 36
 
@@ -49,10 +49,10 @@ Source file: `agoge.md`
 
 # Agoge - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `agoge`
 
 ## Snapshot
@@ -99,10 +99,10 @@ Source file: `arc.md`
 
 # Arc - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `arc`
 
 ## Snapshot
@@ -147,10 +147,10 @@ Source file: `ares.md`
 
 # Ares - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `ares`
 
 ## Snapshot
@@ -197,10 +197,10 @@ Source file: `argus.md`
 
 # Argus - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `argus`
 
 ## Snapshot
@@ -247,10 +247,10 @@ Source file: `chef-s-journal.md`
 
 # Chef's Journal - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `chef-s-journal`
 
 ## Snapshot
@@ -297,10 +297,10 @@ Source file: `demeter.md`
 
 # Demeter - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `demeter`
 
 ## Snapshot
@@ -345,10 +345,10 @@ Source file: `drop.md`
 
 # drop - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `drop`
 
 ## Snapshot
@@ -395,10 +395,10 @@ Source file: `dukkha.md`
 
 # Dukkha - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `dukkha`
 
 ## Snapshot
@@ -444,10 +444,10 @@ Source file: `ecological-constellation.md`
 
 # Ecological Constellation - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `ecological-constellation`
 
 ## Snapshot
@@ -493,10 +493,10 @@ Source file: `faust.md`
 
 # Faust - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `faust`
 
 ## Snapshot
@@ -541,10 +541,10 @@ Source file: `flag.md`
 
 # Flag - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `flag`
 
 ## Snapshot
@@ -591,10 +591,10 @@ Source file: `great-decoupling.md`
 
 # Great Decoupling - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `great-decoupling`
 
 ## Snapshot
@@ -639,10 +639,10 @@ Source file: `haus.md`
 
 # HAUS - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `haus`
 
 ## Snapshot
@@ -689,10 +689,10 @@ Source file: `hearth.md`
 
 # Hearth - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `hearth`
 
 ## Snapshot
@@ -739,10 +739,10 @@ Source file: `hermes.md`
 
 # Hermes - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `hermes`
 
 ## Snapshot
@@ -789,10 +789,10 @@ Source file: `iris.md`
 
 # Iris - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `iris`
 
 ## Snapshot
@@ -839,10 +839,10 @@ Source file: `iroh.md`
 
 # Iroh - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `iroh`
 
 ## Snapshot
@@ -887,10 +887,10 @@ Source file: `layerup.md`
 
 # LayerUp - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `layerup`
 
 ## Snapshot
@@ -937,10 +937,10 @@ Source file: `macht.md`
 
 # Macht - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `macht`
 
 ## Snapshot
@@ -987,10 +987,10 @@ Source file: `morpheus.md`
 
 # Morpheus - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `morpheus`
 
 ## Snapshot
@@ -1037,10 +1037,10 @@ Source file: `narrative.md`
 
 # Narrative - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `narrative`
 
 ## Snapshot
@@ -1087,10 +1087,10 @@ Source file: `orpheus.md`
 
 # Orpheus - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `orpheus`
 
 ## Snapshot
@@ -1135,10 +1135,10 @@ Source file: `padme.md`
 
 # Padme - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `padme`
 
 ## Snapshot
@@ -1183,10 +1183,10 @@ Source file: `pantheon.md`
 
 # Pantheon - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `pantheon`
 
 ## Snapshot
@@ -1233,10 +1233,10 @@ Source file: `psi.md`
 
 # Psi - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `psi`
 
 ## Snapshot
@@ -1283,10 +1283,10 @@ Source file: `psyche.md`
 
 # Psyche - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `psyche`
 
 ## Snapshot
@@ -1331,10 +1331,10 @@ Source file: `punchbuggy.md`
 
 # Punchbuggy - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `punchbuggy`
 
 ## Snapshot
@@ -1381,10 +1381,10 @@ Source file: `pushup-2027.md`
 
 # PushUp 2027 - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `pushup-2027`
 
 ## Snapshot
@@ -1431,10 +1431,10 @@ Source file: `pushup-challenge.md`
 
 # PushUp Challenge - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `pushup-challenge`
 
 ## Snapshot
@@ -1480,10 +1480,10 @@ Source file: `sankofa.md`
 
 # Sankofa - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `sankofa`
 
 ## Snapshot
@@ -1530,10 +1530,10 @@ Source file: `skywalker.md`
 
 # Skywalker - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `skywalker`
 
 ## Snapshot
@@ -1580,10 +1580,10 @@ Source file: `stark.md`
 
 # STARK - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `stark`
 
 ## Snapshot
@@ -1630,10 +1630,10 @@ Source file: `static.md`
 
 # Static - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `static`
 
 ## Snapshot
@@ -1678,10 +1678,10 @@ Source file: `vox-v2.md`
 
 # Vox v2 - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `vox-v2`
 
 ## Snapshot
@@ -1726,10 +1726,10 @@ Source file: `vox.md`
 
 # Vox - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `vox`
 
 ## Snapshot
@@ -1776,10 +1776,10 @@ Source file: `wrestle.md`
 
 # Wrestle - Portfolio Project Record
 
-Generated: 2026-12-01T23:57:48.341Z
+Generated: 2026-12-03T00:06:49.111Z
 Source: `src/js/project-descriptions.ts`
-Branch: content/pushup-split-stark
-Commit: 960d0e8
+Branch: fix/health-frozen-release
+Commit: 568022b
 Project slug: `wrestle`
 
 ## Snapshot

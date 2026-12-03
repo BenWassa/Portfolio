@@ -47,6 +47,8 @@ type ProjectBase = {
   repoUrl?: string;
   /** ISO date (YYYY-MM-DD) the link was loaded and its content confirmed against `repoUrl`. */
   lastVerified?: string;
+  /** Repo-relative path the staleness check watches instead of the whole repo (frozen builds). */
+  verifyPath?: string;
   demoMode?: DemoMode;
   /** Display year. Required for index entries; optional on cards. */
   year?: number;

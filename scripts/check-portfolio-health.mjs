@@ -4,10 +4,13 @@
  *
  *   npm run health [-- --threshold-days=30 --summary=health.md --skip-links --skip-stale --strict]
  *
+ *   node scripts/check-portfolio-health.mjs --self-check
+ *
  * Reads src/js/project-descriptions.ts via the generator's own parser and reports:
  *   1. LINKS (hard failure): every `href` and `demoUrl` must end at HTTP 200 after redirects.
  *   2. STALENESS (warning): a card whose `repoUrl` default branch has commits newer than its
- *      `lastVerified` date, and cards with no `lastVerified`.
+ *      `lastVerified` date, and cards with no `lastVerified`. Optional `verifyPath` limits
+ *      the head and commits-since lookups to commits touching that repo-relative path.
  *   3. TEMPLATE LAG (warning): cards with `demoMode: 'template'` whose template repo (taken from
  *      `demoUrl`/`href`) trails the real repo (`repoUrl`) by more than the threshold. This is the
  *      documented exception in docs/open/INCLUSION-AND-DEMO-WORKPLAN.md (Narrative, Morpheus).
@@ -22,6 +25,7 @@
  * never as a broken link. Set GITHUB_TOKEN to lift the unauthenticated rate limit (60/hour).
  */
 
+import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { readData } from './generate-portfolio-project-docs.mjs';
 
@@ -143,23 +147,48 @@ const ghGet = async (path) => {
   return { status: res.status, body, remaining: res.headers.get('x-ratelimit-remaining') };
 };
 
+const commitQuery = (ref, verifyPath, sinceIso) => {
+  const limit = sinceIso ? 100 : 1;
+  const since = sinceIso ? `&since=${encodeURIComponent(sinceIso)}` : '';
+  const path = verifyPath ? `&path=${encodeURIComponent(verifyPath)}` : '';
+  return `/repos/${ref.owner}/${ref.repo}/commits?per_page=${limit}${since}${path}`;
+};
+
+const headCacheKey = (ref, verifyPath) => JSON.stringify([repoKey(ref), verifyPath ?? null]);
 const headCache = new Map();
 
+const selfCheck = () => {
+  const ref = { owner: 'BenWassa', repo: 'example' };
+  const endpoint = '/repos/BenWassa/example/commits';
+  const path = 'docs/a & b.html';
+  const since = '2026-10-25T23:59:59Z';
+  assert.equal(commitQuery(ref), `${endpoint}?per_page=1`);
+  assert.equal(commitQuery(ref, path), `${endpoint}?per_page=1&path=docs%2Fa%20%26%20b.html`);
+  assert.equal(
+    commitQuery(ref, path, since),
+    `${endpoint}?per_page=100&since=2026-10-25T23%3A59%3A59Z&path=docs%2Fa%20%26%20b.html`
+  );
+  assert.equal(
+    new Set([headCacheKey(ref), headCacheKey(ref, path), headCacheKey(ref, 'docs/index.html')])
+      .size,
+    3
+  );
+  console.log('Health check URL and cache-key assertions passed.');
+};
+
 /**
- * Latest commit on the repo's default branch.
+ * Latest commit on the repo's default branch, optionally filtered by path.
  * Returns { state: 'ok', date, sha } | { state: 'private' } | { state: 'unknown', detail }.
  * Commit date is used rather than `pushed_at`, which also moves on gh-pages deploy pushes.
  */
-const latestCommit = (ref) => {
-  const key = repoKey(ref);
+const latestCommit = (ref, verifyPath) => {
+  const key = headCacheKey(ref, verifyPath);
   if (!headCache.has(key)) {
     headCache.set(
       key,
       (async () => {
         try {
-          const { status, body } = await ghGet(
-            `/repos/${ref.owner}/${ref.repo}/commits?per_page=1`
-          );
+          const { status, body } = await ghGet(commitQuery(ref, verifyPath));
           if (status === 200 && body?.[0]) {
             return {
               state: 'ok',
@@ -167,6 +196,8 @@ const latestCommit = (ref) => {
               sha: body[0].sha.slice(0, 7),
             };
           }
+          if (status === 200 && verifyPath)
+            return { state: 'unknown', detail: 'no commits touching path' };
           if (status === 404) return { state: 'private' };
           if (status === 409) return { state: 'unknown', detail: 'empty repository' };
           if (status === 403 || status === 429)
@@ -184,11 +215,9 @@ const latestCommit = (ref) => {
   return headCache.get(key);
 };
 
-const commitsSince = async (ref, sinceIso) => {
+const commitsSince = async (ref, sinceIso, verifyPath) => {
   try {
-    const { status, body } = await ghGet(
-      `/repos/${ref.owner}/${ref.repo}/commits?per_page=100&since=${encodeURIComponent(sinceIso)}`
-    );
+    const { status, body } = await ghGet(commitQuery(ref, verifyPath, sinceIso));
     if (status !== 200) return null;
     return body.length;
   } catch {
@@ -216,11 +245,13 @@ const checkStaleness = async (projects) => {
       return;
     }
 
-    const head = await latestCommit(ref);
+    const { verifyPath } = p;
+    const head = await latestCommit(ref, verifyPath);
     if (head.state !== 'ok') {
       uncheckable.push({
         title: p.title,
         repoUrl: p.repoUrl,
+        verifyPath,
         reason: head.state === 'private' ? 'private or missing repo (API 404)' : head.detail,
       });
       return;
@@ -231,11 +262,12 @@ const checkStaleness = async (projects) => {
       fresh.push(p.title);
       return;
     }
-    const since = await commitsSince(ref, `${p.lastVerified}T23:59:59Z`);
+    const since = await commitsSince(ref, `${p.lastVerified}T23:59:59Z`, verifyPath);
     stale.push({
       title: p.title,
       repoUrl: p.repoUrl,
       lastVerified: p.lastVerified,
+      verifyPath,
       headDate: isoDay(head.date),
       sha: head.sha,
       days: daysBetween(head.date, `${p.lastVerified}T00:00:00Z`),
@@ -294,6 +326,8 @@ const checkTemplateLag = async (projects) => {
 
 // ---------------------------------------------------------------- reporting
 
+const pathLabel = ({ verifyPath }) => (verifyPath ? ` (${verifyPath})` : '');
+
 const renderText = ({ linkResults, linksByUrl, stale, templates, skipped }) => {
   const out = [];
   const broken = linkResults.filter((r) => !r.ok);
@@ -311,12 +345,13 @@ const renderText = ({ linkResults, linksByUrl, stale, templates, skipped }) => {
     );
     for (const s of stale.stale)
       out.push(
-        `  WARN stale: ${s.title} verified ${s.lastVerified}, repo head ${s.headDate} (${s.sha}), ` +
+        `  WARN stale: ${s.title} verified ${s.lastVerified}, repo head${pathLabel(s)} ${s.headDate} (${s.sha}), ` +
           `${s.days}d later, ${s.commits ?? '?'} commits since`
       );
     for (const s of stale.unverified)
       out.push(`  WARN no lastVerified: ${s.title}${s.note ? ` - ${s.note}` : ''}`);
-    for (const s of stale.uncheckable) out.push(`  INFO not checkable: ${s.title} - ${s.reason}`);
+    for (const s of stale.uncheckable)
+      out.push(`  INFO not checkable: ${s.title}${pathLabel(s)} - ${s.reason}`);
     out.push(
       `TEMPLATE LAG (threshold ${THRESHOLD_DAYS}d): ${templates.filter((t) => t.lagging).length} lagging`
     );
@@ -369,7 +404,7 @@ const renderMarkdown = ({ linkResults, linksByUrl, stale, templates, skipped, pr
       );
       for (const s of stale.stale)
         lines.push(
-          `| [${cell(s.title)}](${s.repoUrl}) | ${s.lastVerified} | ${s.headDate} (\`${s.sha}\`) | ${s.days} | ${s.commits ?? '?'} |`
+          `| [${cell(s.title)}](${s.repoUrl}) | ${s.lastVerified} | ${s.headDate} (\`${s.sha}\`)${cell(pathLabel(s))} | ${s.days} | ${s.commits ?? '?'} |`
         );
     } else lines.push('None.');
     lines.push('');
@@ -397,7 +432,7 @@ const renderMarkdown = ({ linkResults, linksByUrl, stale, templates, skipped, pr
 
     if (stale.uncheckable.length) {
       lines.push('## Not checkable (private or missing repo, or API error)', '');
-      for (const s of stale.uncheckable) lines.push(`- ${s.title}: ${s.reason}`);
+      for (const s of stale.uncheckable) lines.push(`- ${s.title}${pathLabel(s)}: ${s.reason}`);
       lines.push('');
     }
   }
@@ -441,7 +476,7 @@ const main = async () => {
       );
     for (const s of report.stale.stale)
       console.log(
-        `::warning title=Stale card::${s.title}: repo moved ${s.days}d after lastVerified ${s.lastVerified}`
+        `::warning title=Stale card::${s.title}: repo${pathLabel(s)} moved ${s.days}d after lastVerified ${s.lastVerified}`
       );
     for (const t of templates.filter((x) => x.lagging))
       console.log(
@@ -453,7 +488,11 @@ const main = async () => {
   process.exit(flag('strict') && report.stale.stale.length > 0 ? 2 : 0);
 };
 
-main().catch((err) => {
-  console.error(`Health check could not run: ${err?.stack || err}`);
-  process.exit(1);
-});
+if (flag('self-check')) {
+  selfCheck();
+} else {
+  main().catch((err) => {
+    console.error(`Health check could not run: ${err?.stack || err}`);
+    process.exit(1);
+  });
+}
