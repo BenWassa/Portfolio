@@ -25,7 +25,8 @@ Use this as `LLM_CONTEXT.md` when handing PushUp Challenge to another LLM.
   - Social media feature expansion.
 
 ## 3) Links (Use Full URLs)
-- Production app: https://benwassa.github.io/the-pushup-challenge-2025/
+- Production app: https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo
+- PushUp 2027 demo (same repository, Firebase Hosting): https://pushup2025-df07b.web.app/?mode=demo
 - Staging app: N/A
 - Repository: https://github.com/BenWassa/the-pushup-challenge-2025
 - Main branch: https://github.com/BenWassa/the-pushup-challenge-2025/tree/main

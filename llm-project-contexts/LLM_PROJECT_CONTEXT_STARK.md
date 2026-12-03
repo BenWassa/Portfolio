@@ -25,7 +25,7 @@ Use this as `LLM_CONTEXT.md` when handing STARK to another LLM.
   - Opaque proprietary scoring.
 
 ## 3) Links (Use Full URLs)
-- Production app: https://benwassa.github.io/STARK/
+- Production app: https://stark-35c53.web.app
 - Staging app: N/A
 - Repository: https://github.com/BenWassa/STARK
 - Main branch: https://github.com/BenWassa/STARK/tree/main
