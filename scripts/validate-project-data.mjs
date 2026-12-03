@@ -220,6 +220,8 @@ const validateEntry = (entry, label, seen) => {
     if (entry.year === undefined) err(where, 'index entries require a year');
     if (entry.demoUrl !== undefined)
       err(where, 'index entries must not carry a demoUrl (text-only tier)');
+    if (entry.video !== undefined)
+      err(where, 'index entries must not carry a video (text-only tier)');
     for (const f of ['img', 'theme', 'techSpecs']) {
       if (entry[f] !== undefined)
         warn(where, `index entry carries card field "${f}", which is not rendered`);
@@ -271,6 +273,36 @@ const validateEntry = (entry, label, seen) => {
         where,
         `img asset not found${looseHit ? ' (exists only with different letter case)' : ''}: ${path.relative(rootDir, path.join(publicDir, rel))}`
       );
+    }
+  }
+
+  if (entry.video !== undefined) {
+    const video = entry.video;
+    if (!video || typeof video !== 'object' || Array.isArray(video)) {
+      err(where, 'video must be an object');
+    } else {
+      const url = parseUrl(where, 'video.src', video.src);
+      if (
+        url &&
+        (url.host !== 'benwassa.github.io' || !url.pathname.startsWith('/portfolio-videos/'))
+      ) {
+        err(where, 'video.src must be under https://benwassa.github.io/portfolio-videos/');
+      }
+      if (
+        !isNonEmptyString(video.poster) ||
+        /[:\\]/.test(video.poster) ||
+        video.poster.startsWith('/') ||
+        video.poster.split('/').includes('..') ||
+        !existsExactCase(video.poster.replace(/^\.\//, ''))
+      ) {
+        err(where, 'video.poster must name an existing file under the public directory');
+      }
+      if (video.orientation !== 'landscape' && video.orientation !== 'portrait') {
+        err(where, 'video.orientation must be landscape or portrait');
+      }
+      if (video.credit !== undefined && !isNonEmptyString(video.credit)) {
+        err(where, 'video.credit must be a non-empty string');
+      }
     }
   }
 

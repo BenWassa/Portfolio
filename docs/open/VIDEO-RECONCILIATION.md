@@ -20,6 +20,10 @@ Hermes v6, Hearth v5 and HAUS v2 were extracted for owner review. The owner appr
 the separate `portfolio-media` repo, which was created private pending the music licence
 check. All use is noncommercial.
 
+The owner approved Hearth and HAUS launch videos in the project detail view on 2026-12-01.
+The detail view uses local posters and loads the MP4s from the public `portfolio-videos` site
+when visitors press Play. The live demos remain available alongside the videos.
+
 ## Decision log
 
 - **2026-10-25, D3 settled (Ben): rendered videos live outside this repo.** No mp4, mov, webm,
