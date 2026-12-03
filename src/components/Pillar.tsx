@@ -35,6 +35,9 @@ const STATUS_GROUPS: {
   { status: 'completed', label: 'Completed', line: 'from-zinc-500/50', text: 'text-zinc-400' },
 ];
 
+const LANDSCAPE_GRID =
+  'grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 w-full items-start content-start auto-rows-max';
+
 export const Pillar: React.FC<PillarProps> = ({
   id,
   title,
@@ -61,7 +64,7 @@ export const Pillar: React.FC<PillarProps> = ({
   const hasSquareProjects = projects.some((p) => p.orientation === 'square');
   const gridClassName = hasSquareProjects
     ? 'grid grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-8 w-full items-start content-start auto-rows-max'
-    : 'grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 w-full items-start content-start auto-rows-max';
+    : LANDSCAPE_GRID;
   const groups = STATUS_GROUPS.map((group) => ({
     ...group,
     projects: projects.filter((p) => p.status === group.status),
@@ -131,9 +134,30 @@ export const Pillar: React.FC<PillarProps> = ({
                         ></div>
                       </div>
                     </div>
-                    {group.projects.map((project) => (
-                      <ProjectCard key={project.title} project={project} onClick={onProjectClick} />
-                    ))}
+                    {/* In a mixed pillar, landscape cards keep the landscape grid's size. */}
+                    {hasSquareProjects &&
+                      group.projects.some((p) => p.orientation === 'landscape') && (
+                        <div className={`col-span-full ${LANDSCAPE_GRID}`}>
+                          {group.projects
+                            .filter((p) => p.orientation === 'landscape')
+                            .map((project) => (
+                              <ProjectCard
+                                key={project.title}
+                                project={project}
+                                onClick={onProjectClick}
+                              />
+                            ))}
+                        </div>
+                      )}
+                    {group.projects
+                      .filter((p) => !hasSquareProjects || p.orientation !== 'landscape')
+                      .map((project) => (
+                        <ProjectCard
+                          key={project.title}
+                          project={project}
+                          onClick={onProjectClick}
+                        />
+                      ))}
                   </React.Fragment>
                 ))}
               </div>
