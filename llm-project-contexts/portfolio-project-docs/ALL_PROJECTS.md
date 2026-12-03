@@ -1,6 +1,6 @@
 # Portfolio Project Records (Compiled)
 
-Generated: 2026-12-03T00:06:49.369Z
+Generated: 2026-12-03T00:26:04.577Z
 Source folder: `llm-project-contexts/portfolio-project-docs/`
 Total project docs: 36
 
@@ -49,10 +49,10 @@ Source file: `agoge.md`
 
 # Agoge - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `agoge`
 
 ## Snapshot
@@ -99,10 +99,10 @@ Source file: `arc.md`
 
 # Arc - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `arc`
 
 ## Snapshot
@@ -147,10 +147,10 @@ Source file: `ares.md`
 
 # Ares - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `ares`
 
 ## Snapshot
@@ -162,8 +162,8 @@ Project slug: `ares`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/Ares/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/Ares/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/Ares
 - Last verified: 2026-10-13
 - Image path: `assets/projects/ares.png`
@@ -197,10 +197,10 @@ Source file: `argus.md`
 
 # Argus - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `argus`
 
 ## Snapshot
@@ -247,10 +247,10 @@ Source file: `chef-s-journal.md`
 
 # Chef's Journal - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `chef-s-journal`
 
 ## Snapshot
@@ -297,10 +297,10 @@ Source file: `demeter.md`
 
 # Demeter - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `demeter`
 
 ## Snapshot
@@ -345,10 +345,10 @@ Source file: `drop.md`
 
 # drop - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `drop`
 
 ## Snapshot
@@ -395,10 +395,10 @@ Source file: `dukkha.md`
 
 # Dukkha - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `dukkha`
 
 ## Snapshot
@@ -444,10 +444,10 @@ Source file: `ecological-constellation.md`
 
 # Ecological Constellation - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `ecological-constellation`
 
 ## Snapshot
@@ -459,8 +459,8 @@ Project slug: `ecological-constellation`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/ecological-constellation/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/ecological-constellation/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/ecological-constellation
 - Last verified: 2026-10-02
 - Image path: `assets/projects/ecological.png`
@@ -493,10 +493,10 @@ Source file: `faust.md`
 
 # Faust - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `faust`
 
 ## Snapshot
@@ -541,10 +541,10 @@ Source file: `flag.md`
 
 # Flag - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `flag`
 
 ## Snapshot
@@ -591,10 +591,10 @@ Source file: `great-decoupling.md`
 
 # Great Decoupling - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `great-decoupling`
 
 ## Snapshot
@@ -639,10 +639,10 @@ Source file: `haus.md`
 
 # HAUS - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `haus`
 
 ## Snapshot
@@ -689,10 +689,10 @@ Source file: `hearth.md`
 
 # Hearth - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `hearth`
 
 ## Snapshot
@@ -739,10 +739,10 @@ Source file: `hermes.md`
 
 # Hermes - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `hermes`
 
 ## Snapshot
@@ -754,8 +754,8 @@ Project slug: `hermes`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/Hermes/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/Hermes/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/Hermes
 - Last verified: 2026-10-25
 - Image path: `assets/projects/hermes.png`
@@ -764,7 +764,7 @@ Project slug: `hermes`
 ## Core Description
 - Card description: An overnight pipeline that publishes a finite Toronto morning newspaper and sends one push.
 - Portfolio summary: An autonomous pipeline that assembles a personalized Toronto morning newspaper overnight, publishes it as one static page and pushes a single notification.
-- Full description: Hermes publishes The Daily, a finished morning paper for one reader in Toronto. Overnight, a GitHub Actions job pulls world and business stories from the Guardian, NYT and Perigon APIs, adds Toronto local news from RSS, and makes one Gemini call to dedupe, section, rank and summarise them. The result is injected into a single static HTML page, deployed to GitHub Pages and announced with one ntfy push. It is built to be finite - a front page, five desks and a short list of followed writers called Voices - and a weekly job screens their new writing into a digest of at most three pieces. The page is an installable shell with a service worker, and a deterministic test suite runs against recorded fixtures rather than the live network. The published page is the live product, so the card links out instead of embedding a demo.
+- Full description: Hermes publishes The Daily, a finished morning paper for one reader in Toronto. Overnight, a GitHub Actions job pulls world and business stories from the Guardian, NYT and Perigon APIs, adds Toronto local news from RSS, and makes one Gemini call to dedupe, section, rank and summarise them. The result is injected into a single static HTML page, deployed to GitHub Pages and announced with one ntfy push. It is built to be finite - a front page, five desks and a short list of followed writers called Voices - and a weekly job screens their new writing into a digest of at most three pieces. The page is an installable shell with a service worker, and a deterministic test suite runs against recorded fixtures rather than the live network. The card embeds the published page as a live preview.
 
 ## Technical Profile
 - Model: Autonomous Overnight Pipeline
@@ -789,10 +789,10 @@ Source file: `iris.md`
 
 # Iris - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `iris`
 
 ## Snapshot
@@ -839,10 +839,10 @@ Source file: `iroh.md`
 
 # Iroh - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `iroh`
 
 ## Snapshot
@@ -887,10 +887,10 @@ Source file: `layerup.md`
 
 # LayerUp - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `layerup`
 
 ## Snapshot
@@ -937,10 +937,10 @@ Source file: `macht.md`
 
 # Macht - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `macht`
 
 ## Snapshot
@@ -952,8 +952,8 @@ Project slug: `macht`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/macht/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/macht/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/macht
 - Last verified: 2026-10-13
 - Image path: `assets/projects/macht.png`
@@ -987,10 +987,10 @@ Source file: `morpheus.md`
 
 # Morpheus - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `morpheus`
 
 ## Snapshot
@@ -1037,10 +1037,10 @@ Source file: `narrative.md`
 
 # Narrative - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `narrative`
 
 ## Snapshot
@@ -1052,8 +1052,8 @@ Project slug: `narrative`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/Narrative/
-- Demo URL: https://benwassa.github.io/narrative-template/
-- Demo mode: `template`
+- Demo URL: (not set)
+- Demo mode: `none`
 - Repo URL: https://github.com/BenWassa/Narrative
 - Last verified: (not verified)
 - Image path: `assets/projects/narrative.png`
@@ -1062,7 +1062,7 @@ Project slug: `narrative`
 ## Core Description
 - Card description: Keyboard-first curation of travel photos by story role.
 - Portfolio summary: A local-first, keyboard-driven travel photo curation tool that sorts a trip by story role and exports a safe rename script.
-- Full description: Narrative curates a trip by story role instead of by timestamp. It reads a trip folder straight off disk, groups the photos by day, and assigns each shot a role with a single keystroke: A–E for the story, M for mood and food, X to archive. It then generates a copy-based rename script, so the originals are never touched. Everything stays in the browser (Chromium, for folder access). The embedded demo is a separate sample - a preset project of stock photos built from an earlier snapshot. The demo and production use separate version numbers, so the demo label does not indicate a newer production release.
+- Full description: Narrative curates a trip by story role instead of by timestamp. It reads a trip folder straight off disk, groups the photos by day, and assigns each shot a role with a single keystroke: A–E for the story, M for mood and food, X to archive. It then generates a copy-based rename script, so the originals are never touched. Everything stays in the browser (Chromium, for folder access).
 
 ## Technical Profile
 - Model: Local-First Utility
@@ -1087,10 +1087,10 @@ Source file: `orpheus.md`
 
 # Orpheus - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `orpheus`
 
 ## Snapshot
@@ -1135,10 +1135,10 @@ Source file: `padme.md`
 
 # Padme - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `padme`
 
 ## Snapshot
@@ -1183,10 +1183,10 @@ Source file: `pantheon.md`
 
 # Pantheon - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `pantheon`
 
 ## Snapshot
@@ -1198,8 +1198,8 @@ Project slug: `pantheon`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/pantheon/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/pantheon/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/pantheon
 - Last verified: 2026-10-13
 - Image path: `assets/projects/pantheon.png`
@@ -1233,10 +1233,10 @@ Source file: `psi.md`
 
 # Psi - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `psi`
 
 ## Snapshot
@@ -1283,10 +1283,10 @@ Source file: `psyche.md`
 
 # Psyche - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `psyche`
 
 ## Snapshot
@@ -1331,10 +1331,10 @@ Source file: `punchbuggy.md`
 
 # Punchbuggy - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `punchbuggy`
 
 ## Snapshot
@@ -1381,10 +1381,10 @@ Source file: `pushup-2027.md`
 
 # PushUp 2027 - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `pushup-2027`
 
 ## Snapshot
@@ -1431,10 +1431,10 @@ Source file: `pushup-challenge.md`
 
 # PushUp Challenge - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `pushup-challenge`
 
 ## Snapshot
@@ -1480,10 +1480,10 @@ Source file: `sankofa.md`
 
 # Sankofa - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `sankofa`
 
 ## Snapshot
@@ -1530,10 +1530,10 @@ Source file: `skywalker.md`
 
 # Skywalker - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `skywalker`
 
 ## Snapshot
@@ -1580,10 +1580,10 @@ Source file: `stark.md`
 
 # STARK - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `stark`
 
 ## Snapshot
@@ -1630,10 +1630,10 @@ Source file: `static.md`
 
 # Static - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `static`
 
 ## Snapshot
@@ -1678,10 +1678,10 @@ Source file: `vox-v2.md`
 
 # Vox v2 - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `vox-v2`
 
 ## Snapshot
@@ -1726,10 +1726,10 @@ Source file: `vox.md`
 
 # Vox - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `vox`
 
 ## Snapshot
@@ -1741,7 +1741,7 @@ Project slug: `vox`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/Vox_Showcase/
-- Demo URL: (not set)
+- Demo URL: https://benwassa.github.io/Vox_Showcase/
 - Demo mode: `template`
 - Repo URL: https://github.com/BenWassa/Vox
 - Last verified: (not verified)
@@ -1751,7 +1751,7 @@ Project slug: `vox`
 ## Core Description
 - Card description: A CSV vocabulary tracker for Spanish and Mandarin practice.
 - Portfolio summary: A browser-based vocabulary table for tracking Spanish and Mandarin practice with CSV import and export.
-- Full description: Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio opens Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.
+- Full description: Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio embeds Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.
 
 ## Technical Profile
 - Model: CSV Vocabulary Tracker
@@ -1776,10 +1776,10 @@ Source file: `wrestle.md`
 
 # Wrestle - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `wrestle`
 
 ## Snapshot

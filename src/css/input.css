@@ -122,8 +122,12 @@
     box-shadow: none;
   }
 
+  .project-card[data-orientation='square']::before {
+    content: none;
+  }
+
   .project-card[data-orientation='square']:hover {
-    box-shadow: none; /* Mouse move glow handles this via JS/CSS var */
+    box-shadow: none;
     transform: translateY(-4px); /* Slight lift for icons */
   }
 

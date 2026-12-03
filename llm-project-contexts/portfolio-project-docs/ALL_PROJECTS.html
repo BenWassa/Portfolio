@@ -194,7 +194,7 @@
     <section class="content">
       <section class="hero">
       <h1>Portfolio Project Records</h1>
-      <p>Generated: 2026-12-03T00:06:49.369Z</p>
+      <p>Generated: 2026-12-03T00:26:04.577Z</p>
       <p>Total projects: 36</p>
       <p>Source folder: <code>llm-project-contexts/portfolio-project-docs/</code></p>
       <p>Compiled markdown: <a href="./ALL_PROJECTS.md">ALL_PROJECTS.md</a></p>
@@ -969,7 +969,7 @@
       <h3>Description</h3>
       <p>An overnight pipeline that publishes a finite Toronto morning newspaper and sends one push.</p>
       <p>An autonomous pipeline that assembles a personalized Toronto morning newspaper overnight, publishes it as one static page and pushes a single notification.</p>
-      <p>Hermes publishes The Daily, a finished morning paper for one reader in Toronto. Overnight, a GitHub Actions job pulls world and business stories from the Guardian, NYT and Perigon APIs, adds Toronto local news from RSS, and makes one Gemini call to dedupe, section, rank and summarise them. The result is injected into a single static HTML page, deployed to GitHub Pages and announced with one ntfy push. It is built to be finite - a front page, five desks and a short list of followed writers called Voices - and a weekly job screens their new writing into a digest of at most three pieces. The page is an installable shell with a service worker, and a deterministic test suite runs against recorded fixtures rather than the live network. The published page is the live product, so the card links out instead of embedding a demo.</p>
+      <p>Hermes publishes The Daily, a finished morning paper for one reader in Toronto. Overnight, a GitHub Actions job pulls world and business stories from the Guardian, NYT and Perigon APIs, adds Toronto local news from RSS, and makes one Gemini call to dedupe, section, rank and summarise them. The result is injected into a single static HTML page, deployed to GitHub Pages and announced with one ntfy push. It is built to be finite - a front page, five desks and a short list of followed writers called Voices - and a weekly job screens their new writing into a digest of at most three pieces. The page is an installable shell with a service worker, and a deterministic test suite runs against recorded fixtures rather than the live network. The card embeds the published page as a live preview.</p>
       <h3>Technical Profile</h3>
       <dl class="meta-list">
         <div><dt>Model</dt><dd>Autonomous Overnight Pipeline</dd></div>
@@ -1179,7 +1179,7 @@
       <h3>Description</h3>
       <p>Keyboard-first curation of travel photos by story role.</p>
       <p>A local-first, keyboard-driven travel photo curation tool that sorts a trip by story role and exports a safe rename script.</p>
-      <p>Narrative curates a trip by story role instead of by timestamp. It reads a trip folder straight off disk, groups the photos by day, and assigns each shot a role with a single keystroke: A–E for the story, M for mood and food, X to archive. It then generates a copy-based rename script, so the originals are never touched. Everything stays in the browser (Chromium, for folder access). The embedded demo is a separate sample - a preset project of stock photos built from an earlier snapshot. The demo and production use separate version numbers, so the demo label does not indicate a newer production release.</p>
+      <p>Narrative curates a trip by story role instead of by timestamp. It reads a trip folder straight off disk, groups the photos by day, and assigns each shot a role with a single keystroke: A–E for the story, M for mood and food, X to archive. It then generates a copy-based rename script, so the originals are never touched. Everything stays in the browser (Chromium, for folder access).</p>
       <h3>Technical Profile</h3>
       <dl class="meta-list">
         <div><dt>Model</dt><dd>Local-First Utility</dd></div>
@@ -1669,7 +1669,7 @@
       <h3>Description</h3>
       <p>A CSV vocabulary tracker for Spanish and Mandarin practice.</p>
       <p>A browser-based vocabulary table for tracking Spanish and Mandarin practice with CSV import and export.</p>
-      <p>Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio opens Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.</p>
+      <p>Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio embeds Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.</p>
       <h3>Technical Profile</h3>
       <dl class="meta-list">
         <div><dt>Model</dt><dd>CSV Vocabulary Tracker</dd></div>

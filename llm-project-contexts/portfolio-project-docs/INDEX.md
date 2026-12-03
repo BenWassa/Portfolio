@@ -1,9 +1,9 @@
 # Portfolio Project Docs Index
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Total projects: 36
 
 This folder is auto-generated on build. Edit source project data in `src/js/project-descriptions.ts`.
@@ -22,17 +22,17 @@ This folder is auto-generated on build. Edit source project data in `src/js/proj
 | PushUp Challenge | `featured` | `Completed` | `app` | `playbook` | 2026-10-25 | https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo | [pushup-challenge.md](pushup-challenge.md) |
 | PushUp 2027 | `featured` | `prototype` | `app` | `playbook` | — | https://pushup2025-df07b.web.app/?mode=demo | [pushup-2027.md](pushup-2027.md) |
 | Wrestle | `featured` | `active` | `app` | `playbook` | 2026-10-02 | https://benwassa.github.io/wrestlePWA/ | [wrestle.md](wrestle.md) |
-| Narrative | `featured` | `active` | `app` | `template` | — | https://benwassa.github.io/Narrative/ | [narrative.md](narrative.md) |
+| Narrative | `featured` | `active` | `app` | `none` | — | https://benwassa.github.io/Narrative/ | [narrative.md](narrative.md) |
 | Morpheus | `featured` | `active` | `app` | `template` | — | https://benwassa.github.io/template-morpheus/ | [morpheus.md](morpheus.md) |
 | Argus | `featured` | `active` | `app` | `playbook` | 2026-12-01 | https://benwassa.github.io/argus/ | [argus.md](argus.md) |
 | HAUS | `featured` | `active` | `app` | `playbook` | 2026-10-02 | https://benwassa.github.io/HAUS/ | [haus.md](haus.md) |
 | Flag | `featured` | `active` | `app` | `live` | 2026-12-01 | https://benwassa.github.io/flag/ | [flag.md](flag.md) |
 | Chef's Journal | `featured` | `active` | `app` | `playbook` | 2026-12-01 | https://benwassa.github.io/chefs-journal/ | [chef-s-journal.md](chef-s-journal.md) |
-| Ecological Constellation | `featured` | `active` | `app` | `none` | 2026-10-02 | https://benwassa.github.io/ecological-constellation/ | [ecological-constellation.md](ecological-constellation.md) |
-| Hermes | `featured` | `active` | `app` | `none` | 2026-10-25 | https://benwassa.github.io/Hermes/ | [hermes.md](hermes.md) |
-| Ares | `featured` | `active` | `psychology` | `none` | 2026-10-13 | https://benwassa.github.io/Ares/ | [ares.md](ares.md) |
-| Macht | `featured` | `prototype` | `app` | `none` | 2026-10-13 | https://benwassa.github.io/macht/ | [macht.md](macht.md) |
-| Pantheon | `featured` | `prototype` | `app` | `none` | 2026-10-13 | https://benwassa.github.io/pantheon/ | [pantheon.md](pantheon.md) |
+| Ecological Constellation | `featured` | `active` | `app` | `live` | 2026-10-02 | https://benwassa.github.io/ecological-constellation/ | [ecological-constellation.md](ecological-constellation.md) |
+| Hermes | `featured` | `active` | `app` | `live` | 2026-10-25 | https://benwassa.github.io/Hermes/ | [hermes.md](hermes.md) |
+| Ares | `featured` | `active` | `psychology` | `live` | 2026-10-13 | https://benwassa.github.io/Ares/ | [ares.md](ares.md) |
+| Macht | `featured` | `prototype` | `app` | `live` | 2026-10-13 | https://benwassa.github.io/macht/ | [macht.md](macht.md) |
+| Pantheon | `featured` | `prototype` | `app` | `live` | 2026-10-13 | https://benwassa.github.io/pantheon/ | [pantheon.md](pantheon.md) |
 | LayerUp | `featured` | `prototype` | `app` | `none` | 2026-10-13 | https://layer-up-d17b0.web.app/ | [layerup.md](layerup.md) |
 | Psi | `featured` | `draft` | `psychology` | `none` | 2026-10-25 | https://github.com/BenWassa/Psi | [psi.md](psi.md) |
 | Iris | `featured` | `prototype` | `psychology` | `none` | 2026-10-25 | https://github.com/BenWassa/Iris | [iris.md](iris.md) |

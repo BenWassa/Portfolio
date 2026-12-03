@@ -3,7 +3,7 @@ status: open
 lane: opus
 issues: [8, 9, 10, 12, 13, 14, 16, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 31]
 owner: Ben
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Inclusion + demo workplan
@@ -263,6 +263,13 @@ the classic Hyperframes workflow. `/brag --tone "…"` steers style; voiceover i
   rendered mp4 outside the repo unless Ben wants it committed.
 
 ## Decision log
+
+### 2026-12-02 — Live previews and Narrative (Ben)
+
+Ben superseded the 2026-10-02 `link` rulings for Hermes, Ecological Constellation,
+Ares, Macht, Pantheon and Vox. Their cards now embed their public pages as live previews.
+STARK is held back because it requires sign-in. LayerUp is held back because it calls an
+IP-geolocation API on load. Narrative is desktop-only, so its phone preview was removed.
 
 ### 2026-10-24: Poseidon is off the portfolio for now (Ben)
 
