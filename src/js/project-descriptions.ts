@@ -17,7 +17,8 @@ export const projectsData: Project[] = [
     orientation: 'landscape',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/Skywalker',
-    demoMode: 'none',
+    demoUrl: 'https://benwassa.github.io/Skywalker/',
+    demoMode: 'live',
     lastVerified: '2026-10-02',
     techSpecs: {
       model: 'Single-Page Narrative',
@@ -38,7 +39,8 @@ export const projectsData: Project[] = [
     orientation: 'landscape',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/sankofa',
-    demoMode: 'none',
+    demoUrl: 'https://benwassa.github.io/sankofa/',
+    demoMode: 'live',
     lastVerified: '2026-10-02',
     techSpecs: {
       model: 'Static Narrative Site',
@@ -59,7 +61,8 @@ export const projectsData: Project[] = [
     orientation: 'landscape',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/dukkha',
-    demoMode: 'none',
+    demoUrl: 'https://benwassa.github.io/dukkha/',
+    demoMode: 'live',
     lastVerified: '2026-10-02',
     techSpecs: {
       model: 'Interactive Guide',
@@ -80,7 +83,8 @@ export const projectsData: Project[] = [
     orientation: 'landscape',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/agoge',
-    demoMode: 'none',
+    demoUrl: 'https://benwassa.github.io/agoge/',
+    demoMode: 'live',
     lastVerified: '2026-10-02',
     techSpecs: {
       model: 'Narrative Research',

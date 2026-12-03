@@ -271,6 +271,8 @@ Ares, Macht, Pantheon and Vox. Their cards now embed their public pages as live 
 STARK is held back because it requires sign-in. LayerUp is held back because it calls an
 IP-geolocation API on load. Narrative is desktop-only, so its phone preview was removed.
 
+- 2026-12-02 — Sankofa, Skywalker, Agoge and Dukkha now embed as desktop previews. Psi and Iris remain repo links because they have no public site to preview.
+
 ### 2026-10-24: Poseidon is off the portfolio for now (Ben)
 
 - **Decision:** Poseidon's card and long-form description are removed from

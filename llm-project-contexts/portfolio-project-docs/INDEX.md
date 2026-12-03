@@ -1,19 +1,19 @@
 # Portfolio Project Docs Index
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Total projects: 36
 
 This folder is auto-generated on build. Edit source project data in `src/js/project-descriptions.ts`.
 
 | Project | Tier | Status | Type | Demo mode | Last verified | Live URL | Doc |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Skywalker | `featured` | `active` | `narrative` | `none` | 2026-10-02 | https://benwassa.github.io/Skywalker/ | [skywalker.md](skywalker.md) |
-| Sankofa | `featured` | `active` | `narrative` | `none` | 2026-10-02 | https://benwassa.github.io/sankofa/ | [sankofa.md](sankofa.md) |
-| Dukkha | `featured` | `draft` | `psychology` | `none` | 2026-10-02 | https://benwassa.github.io/dukkha/ | [dukkha.md](dukkha.md) |
-| Agoge | `featured` | `draft` | `narrative` | `none` | 2026-10-02 | https://benwassa.github.io/agoge/ | [agoge.md](agoge.md) |
+| Skywalker | `featured` | `active` | `narrative` | `live` | 2026-10-02 | https://benwassa.github.io/Skywalker/ | [skywalker.md](skywalker.md) |
+| Sankofa | `featured` | `active` | `narrative` | `live` | 2026-10-02 | https://benwassa.github.io/sankofa/ | [sankofa.md](sankofa.md) |
+| Dukkha | `featured` | `draft` | `psychology` | `live` | 2026-10-02 | https://benwassa.github.io/dukkha/ | [dukkha.md](dukkha.md) |
+| Agoge | `featured` | `draft` | `narrative` | `live` | 2026-10-02 | https://benwassa.github.io/agoge/ | [agoge.md](agoge.md) |
 | drop | `featured` | `active` | `app` | `live` | 2026-10-02 | https://benwassa.github.io/drop/ | [drop.md](drop.md) |
 | STARK | `featured` | `prototype` | `app` | `none` | — | https://stark-35c53.web.app | [stark.md](stark.md) |
 | Vox | `featured` | `prototype` | `app` | `template` | — | https://benwassa.github.io/Vox_Showcase/ | [vox.md](vox.md) |

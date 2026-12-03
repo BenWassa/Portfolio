@@ -207,21 +207,45 @@ const getLinkLabel = (project: FeaturedProject): string => {
   return project.type === 'app' ? 'Open App' : 'Open Project';
 };
 
-// --- Component: Landscape Modal (Narrative) ---
+const DESKTOP_WIDTH = 1280;
+const DESKTOP_HEIGHT = 800;
+
+// --- Component: Landscape Modal ---
 const LandscapeModal: React.FC<{ project: FeaturedProject; onClose: () => void }> = ({
   project,
   onClose,
 }) => {
   const [imageLoaded, setImageLoaded] = React.useState(false);
+  const [iframeLoaded, setIframeLoaded] = React.useState(false);
+  const [desktopScale, setDesktopScale] = React.useState(1);
+  const panelRef = useRef<HTMLDivElement>(null);
   const linkLabel = getLinkLabel(project);
-  
+
+  useEffect(() => {
+    const panel = panelRef.current;
+    if (!project.demoUrl || !panel) return;
+
+    const update = () => {
+      setDesktopScale(
+        Math.min(1, panel.clientWidth / DESKTOP_WIDTH, panel.clientHeight / DESKTOP_HEIGHT)
+      );
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(panel);
+    return () => observer.disconnect();
+  }, [project.demoUrl]);
+
   // Modal images are above-the-fold, use eager loading
   const imageProps = getResponsiveImageProps(project.img, true);
 
   return (
     <>
-      {/* Left: Image (Bleed, no padding) */}
-      <div className="relative w-full h-[300px] md:h-full overflow-hidden bg-black group">
+      {/* Left: desktop preview or hero image */}
+      <div
+        ref={panelRef}
+        className={`relative w-full h-[300px] md:h-full overflow-hidden bg-black group${project.demoUrl ? ' shrink-0' : ''}`}
+      >
         {!imageLoaded && (
           <div className="absolute inset-0 bg-zinc-900 overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-zinc-800/50 to-transparent animate-[shimmer_2s_infinite]" />
@@ -239,6 +263,39 @@ const LandscapeModal: React.FC<{ project: FeaturedProject; onClose: () => void }
           decoding={imageProps.decoding}
           onLoad={() => setImageLoaded(true)}
         />
+        {project.demoUrl && (
+          <>
+            <div
+              className={`absolute inset-0 flex items-center justify-center bg-black ${
+                iframeLoaded ? 'visible' : 'invisible'
+              }`}
+            >
+              <iframe
+                src={project.demoUrl}
+                title={`${project.title} live preview`}
+                className="block shrink-0 border-none"
+                width={DESKTOP_WIDTH}
+                height={DESKTOP_HEIGHT}
+                style={{ transform: `scale(${desktopScale})`, transformOrigin: 'center' }}
+                loading="lazy"
+                sandbox="allow-same-origin allow-scripts allow-popups allow-forms allow-presentation"
+                onLoad={() => setIframeLoaded(true)}
+              />
+            </div>
+            <div className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-sm border border-white/10">
+              <span
+                className="w-1.5 h-1.5 rounded-full animate-pulse flex-shrink-0"
+                style={{
+                  backgroundColor: project.theme.primary,
+                  boxShadow: `0 0 6px ${project.theme.primary}cc`,
+                }}
+              />
+              <span className="text-[9px] font-mono uppercase tracking-widest text-zinc-400">
+                Live Preview
+              </span>
+            </div>
+          </>
+        )}
       </div>
 
       {/* Right: Content */}
@@ -613,7 +670,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, isOpen, onC
         </button>
 
         {isLandscape ? (
-          <LandscapeModal project={project} onClose={onClose} />
+          <LandscapeModal key={project.demoUrl} project={project} onClose={onClose} />
         ) : (
           <SquareModal project={project} onClose={onClose} />
         )}

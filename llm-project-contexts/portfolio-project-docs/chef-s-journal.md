@@ -1,9 +1,9 @@
 # Chef's Journal - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `chef-s-journal`
 
 ## Snapshot
