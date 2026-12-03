@@ -1,6 +1,6 @@
 # Portfolio Project Records (Compiled)
 
-Generated: 2026-12-03T00:26:04.577Z
+Generated: 2026-12-03T00:54:58.953Z
 Source folder: `llm-project-contexts/portfolio-project-docs/`
 Total project docs: 36
 
@@ -49,10 +49,10 @@ Source file: `agoge.md`
 
 # Agoge - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `agoge`
 
 ## Snapshot
@@ -64,8 +64,8 @@ Project slug: `agoge`
 - Orientation: `landscape`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/agoge/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/agoge/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/agoge
 - Last verified: 2026-10-02
 - Image path: `assets/projects/Agoge.png`
@@ -99,10 +99,10 @@ Source file: `arc.md`
 
 # Arc - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `arc`
 
 ## Snapshot
@@ -147,10 +147,10 @@ Source file: `ares.md`
 
 # Ares - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `ares`
 
 ## Snapshot
@@ -197,10 +197,10 @@ Source file: `argus.md`
 
 # Argus - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `argus`
 
 ## Snapshot
@@ -247,10 +247,10 @@ Source file: `chef-s-journal.md`
 
 # Chef's Journal - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `chef-s-journal`
 
 ## Snapshot
@@ -297,10 +297,10 @@ Source file: `demeter.md`
 
 # Demeter - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `demeter`
 
 ## Snapshot
@@ -345,10 +345,10 @@ Source file: `drop.md`
 
 # drop - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `drop`
 
 ## Snapshot
@@ -395,10 +395,10 @@ Source file: `dukkha.md`
 
 # Dukkha - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `dukkha`
 
 ## Snapshot
@@ -410,8 +410,8 @@ Project slug: `dukkha`
 - Orientation: `landscape`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/dukkha/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/dukkha/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/dukkha
 - Last verified: 2026-10-02
 - Image path: `assets/projects/Dukkha.png`
@@ -444,10 +444,10 @@ Source file: `ecological-constellation.md`
 
 # Ecological Constellation - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `ecological-constellation`
 
 ## Snapshot
@@ -493,10 +493,10 @@ Source file: `faust.md`
 
 # Faust - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `faust`
 
 ## Snapshot
@@ -541,10 +541,10 @@ Source file: `flag.md`
 
 # Flag - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `flag`
 
 ## Snapshot
@@ -591,10 +591,10 @@ Source file: `great-decoupling.md`
 
 # Great Decoupling - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `great-decoupling`
 
 ## Snapshot
@@ -639,10 +639,10 @@ Source file: `haus.md`
 
 # HAUS - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `haus`
 
 ## Snapshot
@@ -689,10 +689,10 @@ Source file: `hearth.md`
 
 # Hearth - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `hearth`
 
 ## Snapshot
@@ -739,10 +739,10 @@ Source file: `hermes.md`
 
 # Hermes - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `hermes`
 
 ## Snapshot
@@ -789,10 +789,10 @@ Source file: `iris.md`
 
 # Iris - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `iris`
 
 ## Snapshot
@@ -839,10 +839,10 @@ Source file: `iroh.md`
 
 # Iroh - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `iroh`
 
 ## Snapshot
@@ -887,10 +887,10 @@ Source file: `layerup.md`
 
 # LayerUp - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `layerup`
 
 ## Snapshot
@@ -937,10 +937,10 @@ Source file: `macht.md`
 
 # Macht - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `macht`
 
 ## Snapshot
@@ -987,10 +987,10 @@ Source file: `morpheus.md`
 
 # Morpheus - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `morpheus`
 
 ## Snapshot
@@ -1037,10 +1037,10 @@ Source file: `narrative.md`
 
 # Narrative - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `narrative`
 
 ## Snapshot
@@ -1087,10 +1087,10 @@ Source file: `orpheus.md`
 
 # Orpheus - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `orpheus`
 
 ## Snapshot
@@ -1135,10 +1135,10 @@ Source file: `padme.md`
 
 # Padme - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `padme`
 
 ## Snapshot
@@ -1183,10 +1183,10 @@ Source file: `pantheon.md`
 
 # Pantheon - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `pantheon`
 
 ## Snapshot
@@ -1233,10 +1233,10 @@ Source file: `psi.md`
 
 # Psi - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `psi`
 
 ## Snapshot
@@ -1283,10 +1283,10 @@ Source file: `psyche.md`
 
 # Psyche - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `psyche`
 
 ## Snapshot
@@ -1331,10 +1331,10 @@ Source file: `punchbuggy.md`
 
 # Punchbuggy - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `punchbuggy`
 
 ## Snapshot
@@ -1381,10 +1381,10 @@ Source file: `pushup-2027.md`
 
 # PushUp 2027 - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `pushup-2027`
 
 ## Snapshot
@@ -1431,10 +1431,10 @@ Source file: `pushup-challenge.md`
 
 # PushUp Challenge - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `pushup-challenge`
 
 ## Snapshot
@@ -1480,10 +1480,10 @@ Source file: `sankofa.md`
 
 # Sankofa - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `sankofa`
 
 ## Snapshot
@@ -1495,8 +1495,8 @@ Project slug: `sankofa`
 - Orientation: `landscape`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/sankofa/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/sankofa/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/sankofa
 - Last verified: 2026-10-02
 - Image path: `assets/projects/Sankofa.png`
@@ -1530,10 +1530,10 @@ Source file: `skywalker.md`
 
 # Skywalker - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `skywalker`
 
 ## Snapshot
@@ -1545,8 +1545,8 @@ Project slug: `skywalker`
 - Orientation: `landscape`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/Skywalker/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/Skywalker/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/Skywalker
 - Last verified: 2026-10-02
 - Image path: `assets/projects/Skywalker.png`
@@ -1580,10 +1580,10 @@ Source file: `stark.md`
 
 # STARK - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `stark`
 
 ## Snapshot
@@ -1630,10 +1630,10 @@ Source file: `static.md`
 
 # Static - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `static`
 
 ## Snapshot
@@ -1678,10 +1678,10 @@ Source file: `vox-v2.md`
 
 # Vox v2 - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `vox-v2`
 
 ## Snapshot
@@ -1726,10 +1726,10 @@ Source file: `vox.md`
 
 # Vox - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `vox`
 
 ## Snapshot
@@ -1776,10 +1776,10 @@ Source file: `wrestle.md`
 
 # Wrestle - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `wrestle`
 
 ## Snapshot

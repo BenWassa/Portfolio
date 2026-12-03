@@ -1,9 +1,9 @@
 # Agoge - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `agoge`
 
 ## Snapshot
@@ -15,8 +15,8 @@ Project slug: `agoge`
 - Orientation: `landscape`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/agoge/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/agoge/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/agoge
 - Last verified: 2026-10-02
 - Image path: `assets/projects/Agoge.png`

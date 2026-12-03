@@ -1,9 +1,9 @@
 # Dukkha - Portfolio Project Record
 
-Generated: 2026-12-03T00:26:04.454Z
+Generated: 2026-12-03T00:54:58.835Z
 Source: `src/js/project-descriptions.ts`
-Branch: feat/live-previews
-Commit: d20be20
+Branch: feat/landscape-previews
+Commit: cd17155
 Project slug: `dukkha`
 
 ## Snapshot
@@ -15,8 +15,8 @@ Project slug: `dukkha`
 - Orientation: `landscape`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/dukkha/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/dukkha/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/dukkha
 - Last verified: 2026-10-02
 - Image path: `assets/projects/Dukkha.png`
