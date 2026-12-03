@@ -1,9 +1,9 @@
 # Ecological Constellation - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `ecological-constellation`
 
 ## Snapshot
@@ -15,8 +15,8 @@ Project slug: `ecological-constellation`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/ecological-constellation/
-- Demo URL: (not set)
-- Demo mode: `none`
+- Demo URL: https://benwassa.github.io/ecological-constellation/
+- Demo mode: `live`
 - Repo URL: https://github.com/BenWassa/ecological-constellation
 - Last verified: 2026-10-02
 - Image path: `assets/projects/ecological.png`

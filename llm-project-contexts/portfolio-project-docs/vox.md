@@ -1,9 +1,9 @@
 # Vox - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `vox`
 
 ## Snapshot
@@ -15,7 +15,7 @@ Project slug: `vox`
 - Orientation: `square`
 - Year: (not set)
 - Live URL: https://benwassa.github.io/Vox_Showcase/
-- Demo URL: (not set)
+- Demo URL: https://benwassa.github.io/Vox_Showcase/
 - Demo mode: `template`
 - Repo URL: https://github.com/BenWassa/Vox
 - Last verified: (not verified)
@@ -25,7 +25,7 @@ Project slug: `vox`
 ## Core Description
 - Card description: A CSV vocabulary tracker for Spanish and Mandarin practice.
 - Portfolio summary: A browser-based vocabulary table for tracking Spanish and Mandarin practice with CSV import and export.
-- Full description: Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio opens Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.
+- Full description: Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio embeds Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.
 
 ## Technical Profile
 - Model: CSV Vocabulary Tracker

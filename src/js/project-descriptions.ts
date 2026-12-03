@@ -95,7 +95,7 @@ export const projectsData: Project[] = [
     tag: 'Daily Domain Tracker',
     desc: 'Setting, tracking, and reviewing habit consistency.',
     href: 'https://benwassa.github.io/drop/',
-      demoUrl: 'https://benwassa.github.io/drop/',
+    demoUrl: 'https://benwassa.github.io/drop/',
     img: 'assets/projects/drop.png',
     alt: 'drop - Tracker',
     theme: { primary: '#3b82f6', secondary: '#1c1c21', tertiary: '#0b0b0f', bg: '#09090b' },
@@ -117,7 +117,7 @@ export const projectsData: Project[] = [
     tag: 'Athletic Bulk Tracker',
     desc: 'A mobile-first athletic bulk tracker for weight, strength and conditioning.',
     href: 'https://stark-35c53.web.app',
-      img: 'assets/projects/STARK.png',
+    img: 'assets/projects/STARK.png',
     alt: 'STARK - Fitness PWA',
     theme: { primary: '#d4956d', secondary: '#b06a3a', tertiary: '#8b5c3c', bg: '#3d2a1f' },
     status: 'prototype',
@@ -137,6 +137,7 @@ export const projectsData: Project[] = [
     tag: 'Language Learning Tracker',
     desc: 'A CSV vocabulary tracker for Spanish and Mandarin practice.',
     href: 'https://benwassa.github.io/Vox_Showcase/',
+    demoUrl: 'https://benwassa.github.io/Vox_Showcase/',
     img: 'assets/projects/Vox.png',
     alt: 'Vox - Language Tool',
     theme: { primary: '#d4956d', secondary: '#b06a3a', tertiary: '#8b5c3c', bg: '#3d2a1f' },
@@ -157,7 +158,7 @@ export const projectsData: Project[] = [
     tag: 'Game',
     desc: 'Minimalist punchbuggy game with instant feedback.',
     href: 'https://benwassa.github.io/punchbuggy/',
-      demoUrl: 'https://benwassa.github.io/punchbuggy/',
+    demoUrl: 'https://benwassa.github.io/punchbuggy/',
     img: 'assets/projects/punchbuggy.png',
     alt: 'Punchbuggy - Game',
     theme: { primary: '#3b82f6', secondary: '#1f2937', tertiary: '#374151', bg: '#111827' },
@@ -179,7 +180,7 @@ export const projectsData: Project[] = [
     tag: 'Shared Watchlist',
     desc: 'A shared watchlist for couples with TMDB metadata and a portfolio-safe demo mode.',
     href: 'https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo',
-      demoUrl: 'https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo',
+    demoUrl: 'https://hearthv2--hearthv2.us-east4.hosted.app/?mode=demo',
     img: 'assets/projects/hearth.png',
     alt: 'Hearth - Watchlist',
     theme: { primary: '#aa6c4b', secondary: '#be185d', tertiary: '#831843', bg: '#3f0f4d' },
@@ -201,7 +202,7 @@ export const projectsData: Project[] = [
     tag: 'Fitness Challenge App',
     desc: 'Pushup challenge tracker with community accountability.',
     href: 'https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo',
-      demoUrl: 'https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo',
+    demoUrl: 'https://benwassa.github.io/the-pushup-challenge-2025/?mode=demo',
     img: 'assets/projects/pushup.png',
     alt: 'PushUp - Fitness App',
     theme: { primary: '#ef4444', secondary: '#b91c1c', tertiary: '#7f1d1d', bg: '#4c0519' },
@@ -268,7 +269,6 @@ export const projectsData: Project[] = [
     tag: 'Travel Photo Organizer',
     desc: 'Keyboard-first curation of travel photos by story role.',
     href: 'https://benwassa.github.io/Narrative/',
-    demoUrl: 'https://benwassa.github.io/narrative-template/',
     img: 'assets/projects/narrative.png',
     alt: 'Narrative - Photo Tool',
     theme: { primary: '#84cc16', secondary: '#65a30d', tertiary: '#4b5320', bg: '#202601' },
@@ -277,7 +277,7 @@ export const projectsData: Project[] = [
     orientation: 'square',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/Narrative',
-    demoMode: 'template',
+    demoMode: 'none',
     techSpecs: {
       model: 'Local-First Utility',
       stack: ['React', 'TypeScript', 'Vite', 'Tailwind'],
@@ -398,6 +398,7 @@ export const projectsData: Project[] = [
     tag: 'Personality Framework',
     desc: 'A personality framework mapping Big Five traits to ecological strategies.',
     href: 'https://benwassa.github.io/ecological-constellation/',
+    demoUrl: 'https://benwassa.github.io/ecological-constellation/',
     img: 'assets/projects/ecological.png',
     alt: 'Ecological Constellation',
     theme: { primary: '#06b6d4', secondary: '#0891b2', tertiary: '#164e63', bg: '#082f4f' },
@@ -406,7 +407,7 @@ export const projectsData: Project[] = [
     orientation: 'square',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/ecological-constellation',
-    demoMode: 'none',
+    demoMode: 'live',
     lastVerified: '2026-10-02',
     techSpecs: {
       model: 'Interactive Visualization',
@@ -421,6 +422,7 @@ export const projectsData: Project[] = [
     tag: 'Morning Newspaper',
     desc: 'An overnight pipeline that publishes a finite Toronto morning newspaper and sends one push.',
     href: 'https://benwassa.github.io/Hermes/',
+    demoUrl: 'https://benwassa.github.io/Hermes/',
     img: 'assets/projects/hermes.png',
     alt: 'Hermes - The Daily morning newspaper',
     theme: { primary: '#c8493c', secondary: '#1a2744', tertiary: '#121c33', bg: '#0b1222' },
@@ -429,7 +431,7 @@ export const projectsData: Project[] = [
     orientation: 'square',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/Hermes',
-    demoMode: 'none',
+    demoMode: 'live',
     lastVerified: '2026-10-25',
     techSpecs: {
       model: 'Autonomous Overnight Pipeline',
@@ -442,6 +444,7 @@ export const projectsData: Project[] = [
     tag: 'Digital Publication',
     desc: 'A digital publication on eight historical cases of mass killing and the conditions that recur across them.',
     href: 'https://benwassa.github.io/Ares/',
+    demoUrl: 'https://benwassa.github.io/Ares/',
     img: 'assets/projects/ares.png',
     alt: 'Ares - Digital publication on mass killing',
     theme: { primary: '#ea6553', secondary: '#7a2114', tertiary: '#241e19', bg: '#0a0806' },
@@ -450,7 +453,7 @@ export const projectsData: Project[] = [
     orientation: 'square',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/Ares',
-    demoMode: 'none',
+    demoMode: 'live',
     lastVerified: '2026-10-13',
     techSpecs: {
       model: 'Static Digital Publication',
@@ -463,6 +466,7 @@ export const projectsData: Project[] = [
     tag: 'Adaptive Strength Training',
     desc: 'Strength training that plans the session, logs sets fast and explains every change.',
     href: 'https://benwassa.github.io/macht/',
+    demoUrl: 'https://benwassa.github.io/macht/',
     img: 'assets/projects/macht.png',
     alt: 'Macht - Strength Training',
     theme: { primary: '#f06a4b', secondary: '#2c2d29', tertiary: '#20211e', bg: '#0f100e' },
@@ -471,7 +475,7 @@ export const projectsData: Project[] = [
     orientation: 'square',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/macht',
-    demoMode: 'none',
+    demoMode: 'live',
     lastVerified: '2026-10-13',
     techSpecs: {
       model: 'Local-First Training PWA',
@@ -488,6 +492,7 @@ export const projectsData: Project[] = [
     tag: 'Daily Learning',
     desc: 'One theme a day, six facets, each hidden until you tap it.',
     href: 'https://benwassa.github.io/pantheon/',
+    demoUrl: 'https://benwassa.github.io/pantheon/',
     img: 'assets/projects/pantheon.png',
     alt: 'Pantheon - Daily Learning',
     theme: { primary: '#c9a35b', secondary: '#2a2824', tertiary: '#15151a', bg: '#0a0a0c' },
@@ -496,7 +501,7 @@ export const projectsData: Project[] = [
     orientation: 'square',
     tier: 'featured',
     repoUrl: 'https://github.com/BenWassa/pantheon',
-    demoMode: 'none',
+    demoMode: 'live',
     lastVerified: '2026-10-13',
     techSpecs: {
       model: 'Local-First Content PWA',
@@ -701,7 +706,7 @@ export const projectDescriptions: ProjectDescriptions = {
   vox: {
     portfolio:
       'A browser-based vocabulary table for tracking Spanish and Mandarin practice with CSV import and export.',
-    full: 'Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio opens Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.',
+    full: 'Vox is a small vocabulary tracker for self-directed language study. It displays Spanish and Mandarin vocabulary in tables, tracks practice counts and status, and supports uploading and exporting CSV files. The portfolio embeds Vox Showcase, a separate copy populated with sample vocabulary. The current app is a static table; a broader learning dashboard is still in development.',
   },
 
   orpheus: {
@@ -760,7 +765,7 @@ export const projectDescriptions: ProjectDescriptions = {
   narrative: {
     portfolio:
       'A local-first, keyboard-driven travel photo curation tool that sorts a trip by story role and exports a safe rename script.',
-    full: 'Narrative curates a trip by story role instead of by timestamp. It reads a trip folder straight off disk, groups the photos by day, and assigns each shot a role with a single keystroke: A–E for the story, M for mood and food, X to archive. It then generates a copy-based rename script, so the originals are never touched. Everything stays in the browser (Chromium, for folder access). The embedded demo is a separate sample - a preset project of stock photos built from an earlier snapshot. The demo and production use separate version numbers, so the demo label does not indicate a newer production release.',
+    full: 'Narrative curates a trip by story role instead of by timestamp. It reads a trip folder straight off disk, groups the photos by day, and assigns each shot a role with a single keystroke: A–E for the story, M for mood and food, X to archive. It then generates a copy-based rename script, so the originals are never touched. Everything stays in the browser (Chromium, for folder access).',
   },
 
   morpheus: {
@@ -789,7 +794,7 @@ export const projectDescriptions: ProjectDescriptions = {
 
   chefsjournal: {
     portfolio:
-      "A household cooking journal PWA for logging the meals you cook, with ratings, a cookbook and a shared shopping list.",
+      'A household cooking journal PWA for logging the meals you cook, with ratings, a cookbook and a shared shopping list.',
     full: "Chef's Journal is a shared record of what a household actually cooks. Each meal is logged with structured ingredients, taste, texture and visuals ratings, photos and notes, and builds into favourites and stats over time. A cookbook holds the recipes and a shopping list keeps the next trip in one place. Production is a Google sign-in PWA on Firestore, shared between household members; the embedded demo runs on a sample journal of fictional meals with no sign-in, and nothing is saved.",
   },
 
@@ -801,7 +806,7 @@ export const projectDescriptions: ProjectDescriptions = {
   hermes: {
     portfolio:
       'An autonomous pipeline that assembles a personalized Toronto morning newspaper overnight, publishes it as one static page and pushes a single notification.',
-    full: 'Hermes publishes The Daily, a finished morning paper for one reader in Toronto. Overnight, a GitHub Actions job pulls world and business stories from the Guardian, NYT and Perigon APIs, adds Toronto local news from RSS, and makes one Gemini call to dedupe, section, rank and summarise them. The result is injected into a single static HTML page, deployed to GitHub Pages and announced with one ntfy push. It is built to be finite - a front page, five desks and a short list of followed writers called Voices - and a weekly job screens their new writing into a digest of at most three pieces. The page is an installable shell with a service worker, and a deterministic test suite runs against recorded fixtures rather than the live network. The published page is the live product, so the card links out instead of embedding a demo.',
+    full: 'Hermes publishes The Daily, a finished morning paper for one reader in Toronto. Overnight, a GitHub Actions job pulls world and business stories from the Guardian, NYT and Perigon APIs, adds Toronto local news from RSS, and makes one Gemini call to dedupe, section, rank and summarise them. The result is injected into a single static HTML page, deployed to GitHub Pages and announced with one ntfy push. It is built to be finite - a front page, five desks and a short list of followed writers called Voices - and a weekly job screens their new writing into a digest of at most three pieces. The page is an installable shell with a service worker, and a deterministic test suite runs against recorded fixtures rather than the live network. The card embeds the published page as a live preview.',
   },
   ares: {
     portfolio:

@@ -1,9 +1,9 @@
 # Psyche - Portfolio Project Record
 
-Generated: 2026-12-03T00:06:49.111Z
+Generated: 2026-12-03T00:26:04.454Z
 Source: `src/js/project-descriptions.ts`
-Branch: fix/health-frozen-release
-Commit: 568022b
+Branch: feat/live-previews
+Commit: d20be20
 Project slug: `psyche`
 
 ## Snapshot
