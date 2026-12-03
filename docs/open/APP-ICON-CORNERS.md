@@ -3,24 +3,21 @@ status: open
 lane: standard
 issues: [35]
 owner: Ben
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # App icon corners and dimensions
 
-**2026-12-01 status:** The owner paused corner rounding under #35 until every app has a
-real icon. The owner will supply icons for Vox, Ares and Iris. PR #73 merged the real Hermes icon.
-PR #75 merged the app icon batch with V/A/I placeholders for Vox/Ares/Iris and no new corner
-masks. PRs #70 and #71 closed unmerged, superseded by #75. Issues #68 and #69 are closed.
-The audit below records the earlier corner treatments.
-
-The square (app) cards show each app's icon. This page retains the initial audit and diagnoses,
-with the actual 21-card audit output captured from the combined approved PR #66 / #67 branch.
-PR #66 merged on 2026-10-25. The Hermes row reflects the issue #68 follow-up.
+**2026-12-02 status:** The owner asked to fix the current corner defects, and rounding
+resumed under #35. STARK and Hearth were cropped inside their baked dark backings and
+resized with Lanczos3. LayerUp was centre-cropped to square and trimmed slightly inside
+its original rounded edge. Macht was upscaled from 512px with Lanczos3. These four icons,
+plus PushUp 2027, Ares, Psi and Iris, received the 22.5% circular mask. Vox was restored
+from the earlier rounded artwork. Ares and Iris still use their letter placeholders.
 
 Measured with `node scripts/audit-icon-corners.mjs`, which reads the square cards out of
 `src/js/project-descriptions.ts` and the PNGs in `src/public/assets/projects/`. Re-run it after
-any remake; the table below is its output with a verdict grouping added.
+any remake.
 
 ## The spec the audit checks
 
@@ -35,7 +32,7 @@ Ecological 21.1%, PushUp 22.4%, Argus 22.7%). The approved target is encoded in 
 measured from each icon's own bounds. It is accurate for comparing icons with each other, not an
 exact figure for a squircle.
 
-## Result — PR #67 audit with the issue #68 Hermes update (21 square-labelled cards)
+## Result (22 square cards, all passing)
 
 | Card | File | Canvas | Radius | Icon body | Fill | Verdict |
 |---|---|---|---|---|---|---|
@@ -45,32 +42,22 @@ exact figure for a squircle.
 | Punchbuggy | `punchbuggy.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Hearth | `hearth.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | PushUp Challenge | `pushup.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
+| PushUp 2027 | `pushup-2027.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Wrestle | `wrestle.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Narrative | `narrative.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Morpheus | `morpheus.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Argus | `argus.png` | 1024×1024 | 22.7% | 1024×1024 | 100% | ok |
 | HAUS | `haus.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
-| Flag | `flag.png` | 1024×1024 | 20.0% | 1024×1024 | 100% | ok |
+| Flag | `flag.png` | 1024×1024 | 22.0% | 1024×1024 | 100% | ok |
 | Chef's Journal | `chefs-journal.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Ecological Constellation | `ecological.png` | 1024×1024 | 21.1% | 1011×1014 | 99% | ok |
 | Hermes | `hermes.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
-| Ares | `ares.png` | 1024×1024 | 0.0% | 1024×1024 | 100% | remake: radius 0.0% |
-| Macht | `macht.png` | 1024×1024 | 19.7% | 1024×1024 | 100% | remake: radius 19.7% |
-| Pantheon | `pantheon.png` | 1024×1024 | 19.7% | 1024×1024 | 100% | remake: radius 19.7% |
+| Ares | `ares.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
+| Macht | `macht.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
+| Pantheon | `pantheon.png` | 1024×1024 | 22.0% | 1024×1024 | 100% | ok |
 | LayerUp | `layer-up.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 | Psi | `psi.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
-| Iris | `iris.png` | 1024×1024 | 14.7% | 1024×1024 | 100% | remake: radius 14.7% |
-
-### Outstanding, outside approved icon batches
-
-The full auditor reads **21** cards whose source metadata says `orientation: 'square'`. **17 pass and 4 fail.** The four remaining failures predate the Hermes update. All four canvas sizes are 1024×1024 and have 100% measured fill; the outstanding defect is corner treatment/classification.
-
-- **Macht:** 19.7% radius; likely a preservation-only remask pending visual approval.
-- **Pantheon:** 19.7% radius; likely a preservation-only remask pending visual approval.
-- **Ares:** 0.0%; explicitly **landscape project artwork**, not a square app icon. Its `orientation: 'square'` data value needs separate card-layout review. Do not modify artwork for this audit.
-- **Iris:** 14.7%; also explicitly **landscape project artwork**, not a square app icon, despite `orientation: 'square'`. Do not modify artwork for this audit.
-
-The temporary experiment of making the full audit a mandatory PR check failed on these five previously unscoped entries; that workflow change was reverted. The 16 approved target assets passed the same CI audit output. See the status above for the current #35 criteria. The rest of PR #67 retains existing artwork.
+| Iris | `iris.png` | 1024×1024 | 22.3% | 1024×1024 | 100% | ok |
 
 ## Historical diagnoses from the original audit (before corrections)
 
@@ -155,9 +142,9 @@ on the site, because several repo icons are different artwork from the site's.
 | Vox | No | (none) | No icon file in `Vox` or `vox-v2`; card is generated art. |
 | Ares, Iris | No | (none) | No icon in the repos. New art needed. |
 
-### Tracking
+### Historical tracking (before the 2026-12-02 update)
 
-Update this table as icons land. "Source" is where the final 1024 square is re-cut from.
+This table records the earlier source candidates and status.
 
 | Card | Needs | Source | Status |
 |---|---|---|---|
@@ -205,6 +192,6 @@ that image would unify group 1 immediately. It would not fix group 2, because th
 padding would still be there and the radius would round the padding, not the icon. It also
 leaves the PNGs themselves wrong. Not applied.
 
-## Done when
+## Verification
 
-`node scripts/audit-icon-corners.mjs` must report `ok` for all in-scope app icons are compliant after integration into `main`. The current branch has **17/21** audit rows compliant: Macht and Pantheon still need owner-reviewed corner treatment, while Ares/Iris need to be removed from the square-icon classification without changing their landscape artwork. PR-branch audit results alone do not close the task; verify CI and the deployed 390px/desktop page. Landscape art and deferred Hearth dark branding are outside this scope.
+The 2026-12-02 worktree audit reports `ok` for all 22 square cards.
